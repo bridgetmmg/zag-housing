@@ -52,12 +52,13 @@ export function ownerType(name) {
   return "individual";
 }
 
-const NON_RESIDENTIAL = /VACANT|COMMERCIAL|RETAIL|OFFICE|CHURCH|RELIGIOUS|SCHOOL|EDUCATION|PARKING|INDUSTR|WAREHOUSE|UTILIT|GOVERN|PARK\b|RIGHT OF WAY|ROW\b|HOSPITAL|BANK|RESTAURANT|SERVICE|MANUFACT|STORAGE/;
+// Spokane County property-use names for homes: "Single Unit", "Two-to-Four Unit",
+// "Five-Plus Unit", "Other Residential" (seen in the county data, Dec 2026).
+// Everything else (Wholesale, Hotel/Motel, Inst Lodging, Vacant Land, Retail…) is skipped.
+const RESIDENTIAL = /\bUNIT\b|RESIDENTIAL|CONDO|DUPLEX|TRIPLEX|FOURPLEX|APARTMENT/;
 
 export function isResidentialUse(desc) {
-  const d = String(desc || "").toUpperCase();
-  if (!d) return false;
-  return !NON_RESIDENTIAL.test(d);
+  return RESIDENTIAL.test(String(desc || "").toUpperCase());
 }
 
 // Center point of a polygon from the county (first ring, simple average).

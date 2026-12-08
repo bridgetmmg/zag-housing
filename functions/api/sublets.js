@@ -34,7 +34,7 @@ const clean = (v, max) => String(v ?? "").replace(/[\u0000-\u001f]/g, " ").trim(
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(new Date(s + "T00:00:00Z"));
 
 function notConnected() {
-  return json({ error: "The sublet board isn't connected to storage yet. Bind a KV namespace named SUBLETS in Cloudflare Pages settings." }, 503);
+  return json({ error: "The sublet board isn't connected to storage yet. Check that the SUBLETS KV binding in wrangler.jsonc deployed." }, 503);
 }
 
 export async function onRequestGet({ env }) {

@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "zag-housing-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/rentals.json data/stats.json
+          git add public/data/rentals.json public/data/stats.json
           git diff --cached --quiet && echo "No changes." && exit 0
           git commit -m "Monthly rental directory rebuild $(date -u +%Y-%m-%d)"
           git pull --rebase

@@ -38,15 +38,15 @@ async function main() {
   }
 
   const today = new Date().toISOString().slice(0, 10);
-  const prev = await readJson("data/listings.json", { listings: [] });
+  const prev = await readJson("public/data/listings.json", { listings: [] });
   const { listings, added, removed } = mergeListings(prev.listings, fetched, today);
 
   await writeFile(
-    "data/listings.json",
+    "public/data/listings.json",
     JSON.stringify({ updated: today, radiusMiles: RADIUS_MILES, source: "RentCast", listings }, null, 1) + "\n"
   );
 
-  const stats = await readJson("data/stats.json", { history: [] });
+  const stats = await readJson("public/data/stats.json", { history: [] });
   const history = stats.history || [];
   const todayEntry = history.find((h) => h.date === today);
   if (todayEntry) { // ran more than once today (e.g. a manual run): add to today's totals
@@ -62,7 +62,7 @@ async function main() {
   stats.removedLastRun = removed;
   stats.totalRemoved = history.reduce((sum, h) => sum + (h.removed || 0), 0);
   stats.history = history.slice(-90);
-  await writeFile("data/stats.json", JSON.stringify(stats, null, 1) + "\n");
+  await writeFile("public/data/stats.json", JSON.stringify(stats, null, 1) + "\n");
 
   console.log(`RentCast returned ${fetched.length} records → ${listings.length} active listings (${added} new, ${removed} removed).`);
 }

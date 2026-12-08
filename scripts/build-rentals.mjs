@@ -74,13 +74,13 @@ async function main() {
     byOwnerType: counts,
     rentals,
   };
-  await writeFile("data/rentals.json", JSON.stringify(out) + "\n");
+  await writeFile("public/data/rentals.json", JSON.stringify(out) + "\n");
 
   try {
-    const stats = JSON.parse(await readFile("data/stats.json", "utf8"));
+    const stats = JSON.parse(await readFile("public/data/stats.json", "utf8"));
     stats.rentalsBuilt = out.built;
     stats.rentalCount = out.count;
-    await writeFile("data/stats.json", JSON.stringify(stats, null, 1) + "\n");
+    await writeFile("public/data/stats.json", JSON.stringify(stats, null, 1) + "\n");
   } catch { /* stats file is optional */ }
 
   console.log(`Saved ${rentals.length} likely rentals (${JSON.stringify(counts)}).`);

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zag Housing</title>
+  <meta name="description" content="Every off-campus rental near Gonzaga in one place, kept up to date automatically.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zag Housing</a>
+      <nav>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="listings.html">1 · Listings</a>
+        <a href="map.html">2 · Rental Map</a>
+        <a href="sublets.html">3 · Sublets</a>
+        <a href="about.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="card problem">
+      <h1>The Problem</h1>
+      <dl>
+        <dt>The problem:</dt>
+        <dd>Gonzaga only guarantees on-campus housing for first- and second-year students, so most juniors and seniors have to find a place off campus. The university's off-campus housing page is supposed to help, but it isn't kept up to date and it doesn't list all of the options out there. Students end up searching Facebook groups, group chats, yard signs and national rental sites, and still miss houses that never get posted anywhere.</dd>
+
+        <dt>How I know it's real:</dt>
+        <dd id="audit-text">Listings on the GU site stay up after the place is rented, and many houses in the Logan neighborhood are rented by word of mouth and never appear on it at all. <span id="audit-numbers"></span></dd>
+
+        <dt>What "fixed" looks like:</dt>
+        <dd>One site that shows every rental near campus, including the ones that aren't advertised, where listings update themselves every day and disappear when they're gone, and where students can hand off a room when they study abroad or leave mid-lease. No student or landlord has to keep it up to date by hand.</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>Right now</h2>
+      <div class="stats" id="stats">
+        <div class="stat"><div class="n" id="s-active">—</div><div class="l">active listings within 1.5 miles</div></div>
+        <div class="stat good"><div class="n" id="s-updated">—</div><div class="l">listings last checked</div></div>
+        <div class="stat bad"><div class="n" id="s-removed">—</div><div class="l">stale listings removed automatically</div></div>
+        <div class="stat"><div class="n" id="s-rentals">—</div><div class="l">likely rentals in Logan, listed or not</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>My Tools</h2>
+      <div class="tools">
+        <a class="tool-link" href="listings.html">
+          <strong>1 · Live Listings →</strong>
+          <p>Every rental currently listed within 1.5 miles of campus, pulled in automatically each morning. Each listing shows the date it was last confirmed, its walking time to campus and rent per bedroom. Listings that come off the market are removed the next day, so the list never goes stale.</p>
+        </a>
+        <a class="tool-link" href="map.html">
+          <strong>2 · Rental Map →</strong>
+          <p>A map of every house in the Logan neighborhood whose owner doesn't live there, built from Spokane County property records. It shows the houses that never get advertised, so you can see which blocks are student rentals and plan ahead.</p>
+        </a>
+        <a class="tool-link" href="sublets.html">
+          <strong>3 · Sublet Board →</strong>
+          <p>For Gonzaga emails only. Post your room when you're studying abroad, interning or graduating early, and search by the dates you need. Posts delete themselves after the sublet ends.</p>
+        </a>
+      </div>
+      <p class="lead" style="margin:14px 0 0">Nobody types listings into this site. A scheduled job in GitHub Actions updates it every day, and Cloudflare Pages republishes it automatically. See <a href="about.html">How it works</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Did it work?</h2>
+      <!-- BRIDGET: replace the two paragraphs below with your own results before you submit. -->
+      <h3>How I tested it:</h3>
+      <p class="fill">Describe who tried the site (for example, 5 classmates looking for housing for next year) and what they did with it.</p>
+      <h3>What I found:</h3>
+      <p class="fill">Compare it to the GU off-campus page: how many current listings each one had, how many stale listings were removed automatically, and what your testers said.</p>
+    </section>
+
+  </main>
+  <footer class="site">Not affiliated with Gonzaga University. Listing data from RentCast; property data from the Spokane County Assessor.</footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    (async () => {
+      const stats = await getJson("data/stats.json", {});
+      const rentals = await getJson("data/rentals.json", {});
+      document.getElementById("s-active").textContent = stats.activeListings ?? "—";
+      document.getElementById("s-updated").textContent = stats.listingsUpdated ? agoText(stats.listingsUpdated) : "not yet";
+      document.getElementById("s-removed").textContent = stats.totalRemoved ?? 0;
+      document.getElementById("s-rentals").textContent = rentals.count ? rentals.count.toLocaleString() : "—";
+
+      const a = window.AUDIT || {};
+      if (a.checked) {
+        document.getElementById("audit-numbers").textContent =
+          `When I checked ${a.checked} listings on the GU off-campus page${a.date ? " on " + a.date : ""}, ${a.stale} of them were already rented or no longer available` +
+          (a.surveyed ? `, and only ${a.usedGuSite} of ${a.surveyed} students I asked had found their current housing through it.` : ".");
+      }
+    })();
+  </script>
+</body>
+</html>

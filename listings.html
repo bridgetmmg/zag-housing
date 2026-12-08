@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Listings · Zag Housing</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zag Housing</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="listings.html" aria-current="page">1 · Listings</a>
+        <a href="map.html">2 · Rental Map</a>
+        <a href="sublets.html">3 · Sublets</a>
+        <a href="about.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h1>Live Listings</h1>
+      <p class="lead">Every rental listed within 1.5 miles of Gonzaga, checked automatically every morning. <span id="updated"></span></p>
+      <div id="empty-note" class="notice warn hidden">No listings yet. They appear after the daily update runs for the first time (see the README for setup).</div>
+
+      <div class="filters">
+        <div>
+          <label for="f-beds">Bedrooms</label>
+          <select id="f-beds">
+            <option value="">Any</option>
+            <option value="1">1+</option><option value="2">2+</option><option value="3">3+</option>
+            <option value="4">4+</option><option value="5">5+</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-per">Max rent per bedroom</label>
+          <select id="f-per">
+            <option value="">Any</option>
+            <option value="500">$500</option><option value="650">$650</option><option value="800">$800</option>
+            <option value="1000">$1,000</option><option value="1300">$1,300</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-walk">Max walk to campus</label>
+          <select id="f-walk">
+            <option value="">Any</option>
+            <option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="25">25 min</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-sort">Sort by</label>
+          <select id="f-sort">
+            <option value="walk">Closest to campus</option>
+            <option value="per">Lowest rent per bedroom</option>
+            <option value="price">Lowest total rent</option>
+            <option value="new">Newest on this site</option>
+          </select>
+        </div>
+      </div>
+      <label class="check small" style="margin-top:10px"><input type="checkbox" id="f-reported"> Show listings that 3+ students reported as already rented</label>
+    </section>
+
+    <div class="results-head">
+      <h2 id="count" style="margin:0">Loading…</h2>
+      <span class="muted small">Walking times are estimates from straight-line distance.</span>
+    </div>
+    <div class="cards" id="results"></div>
+  </main>
+  <footer class="site">Listing data from RentCast. Always confirm details with the landlord before signing anything.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/listings.js"></script>
+</body>
+</html>

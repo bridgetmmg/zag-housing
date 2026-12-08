@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rental Map · Zag Housing</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zag Housing</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="listings.html">1 · Listings</a>
+        <a href="map.html" aria-current="page">2 · Rental Map</a>
+        <a href="sublets.html">3 · Sublets</a>
+        <a href="about.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h1>Rental Map</h1>
+      <p class="lead">Every house in the Logan neighborhood whose owner doesn't live there, found automatically in Spokane County property records. These are the houses that turn over to students, including the ones that never get advertised. Houses listed for rent right now are in blue.</p>
+      <div id="empty-note" class="notice warn hidden">The rental directory hasn't been built yet. Run the "Build rental directory" workflow in GitHub Actions (see the README).</div>
+
+      <div class="legend">
+        <label><input type="checkbox" id="show-listed" checked> <span class="dot" style="background:#2e5e9e"></span> <span>Listed for rent now (<span id="n-listed">0</span>)</span></label>
+        <label><input type="checkbox" id="show-gu" checked> <span class="dot" style="background:#7a3fb0"></span> <span>Gonzaga-owned (<span id="n-gu">0</span>)</span></label>
+        <label><input type="checkbox" id="show-rentals" checked> <span class="dot" style="background:#8a94a3"></span> <span>Likely rental, not listed (<span id="n-rentals">0</span>)</span></label>
+      </div>
+      <div id="map" role="region" aria-label="Map of rentals near Gonzaga"></div>
+      <p class="small muted" id="built"></p>
+    </section>
+  </main>
+  <footer class="site">Map © OpenStreetMap contributors. Property data from the Spokane County Assessor; owner names are not shown.</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

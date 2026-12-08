@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sublet Board · Zag Housing</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zag Housing</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="listings.html">1 · Listings</a>
+        <a href="map.html">2 · Rental Map</a>
+        <a href="sublets.html" aria-current="page">3 · Sublets</a>
+        <a href="about.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h1>Sublet Board</h1>
+      <p class="lead">Studying abroad, interning, or graduating in December? Post your room here instead of paying rent on an empty bedroom. Need a place for one semester or a summer? Search by your dates. Gonzaga emails only, and every post deletes itself after the sublet ends.</p>
+      <div id="offline" class="notice warn hidden"></div>
+      <div class="notice warn small">Most leases say your landlord has to approve a sublet. Get their OK in writing before you hand over keys, and never send a deposit before you've seen the place.</div>
+    </section>
+
+    <section class="card">
+      <h2>Find a sublet</h2>
+      <div class="filters">
+        <div><label for="need-start">I need a place from</label><input type="date" id="need-start"></div>
+        <div><label for="need-end">until</label><input type="date" id="need-end"></div>
+        <div><label for="need-max">Max rent per month</label><input type="number" id="need-max" min="0" step="50" placeholder="Any"></div>
+        <div><button class="ghost" id="clear">Clear</button></div>
+      </div>
+      <div class="results-head"><h3 id="count" style="margin:0">Loading…</h3></div>
+      <div class="cards" id="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>Post your room</h2>
+      <form id="post-form">
+        <div class="grid">
+          <div style="grid-column: 1 / -1"><label for="p-title">Title</label><input id="p-title" maxlength="80" required placeholder="Room in a 5-bedroom house, 2 blocks from campus"></div>
+          <div style="grid-column: 1 / -1"><label for="p-address">Address or block</label><input id="p-address" maxlength="120" required placeholder="1000 block of E Sharp Ave"></div>
+          <div><label for="p-rent">Rent per month ($)</label><input id="p-rent" type="number" min="0" max="10000" step="1" required></div>
+          <div><label for="p-start">Available from</label><input id="p-start" type="date" required></div>
+          <div><label for="p-end">Until</label><input id="p-end" type="date" required></div>
+          <div><label for="p-beds">Room type</label>
+            <select id="p-beds"><option>Private room</option><option>Shared room</option><option>Whole studio/1-bed</option><option>Whole house/apartment</option></select>
+          </div>
+          <div style="grid-column: 1 / -1"><label for="p-desc">Details</label><textarea id="p-desc" rows="3" maxlength="800" placeholder="Roommates, parking, laundry, pets, what's included…"></textarea></div>
+          <div style="grid-column: span 2"><label for="p-email">Your Gonzaga email</label><input id="p-email" type="email" required placeholder="you@zagmail.gonzaga.edu"></div>
+          <div class="row" style="align-self:end">
+            <label class="check"><input type="checkbox" id="p-furnished"> Furnished</label>
+            <label class="check"><input type="checkbox" id="p-utilities"> Utilities included</label>
+          </div>
+        </div>
+        <p class="small muted">Your email is shown on the post so students can contact you.</p>
+        <button type="submit">Post sublet</button>
+        <div id="post-msg" class="notice hidden"></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site">Not affiliated with Gonzaga University. Posts are removed automatically a week after the end date.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/sublets.js"></script>
+</body>
+</html>

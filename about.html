@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works · Zag Housing</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Zag Housing</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="listings.html">1 · Listings</a>
+        <a href="map.html">2 · Rental Map</a>
+        <a href="sublets.html">3 · Sublets</a>
+        <a href="about.html" aria-current="page">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h1>How it works</h1>
+      <p class="lead">The GU off-campus page goes out of date because it depends on landlords coming back to post and remove listings, and many never do. This site doesn't depend on anyone typing anything in. Here's what runs automatically.</p>
+      <ol class="howto">
+        <li><strong>1. Every morning: pull listings</strong>A scheduled GitHub Actions job asks the RentCast API for every active rental within 1.5 miles of College Hall.</li>
+        <li><strong>2. Remove stale listings</strong>Anything that's no longer on the market, or that RentCast hasn't seen in 14 days, is dropped. Every listing that's still live gets a "last confirmed" date.</li>
+        <li><strong>3. Publish</strong>The job saves the results to the GitHub repo, and Cloudflare Pages republishes the site within a minute or two.</li>
+        <li><strong>4. Once a month: find unlisted rentals</strong>A second job reads Spokane County property records for the Logan neighborhood and flags every house whose owner's mailing address is somewhere else, meaning the owner doesn't live there.</li>
+        <li><strong>5. Students fill the gaps</strong>Students can flag a listing that's already rented (3 reports hide it), and post or find sublets. Sublets delete themselves after they end.</li>
+      </ol>
+      <p class="small muted" id="last-runs"></p>
+    </section>
+
+    <section class="card">
+      <h2>Where the data comes from</h2>
+      <h3>Listings: RentCast API</h3>
+      <p>A rental-data service that collects listings from across the web. The free plan allows 50 requests a month. This site uses one request a day, about 30 a month, because one request returns every listing near campus.</p>
+      <h3>Rental map: Spokane County Assessor</h3>
+      <p>The county's public parcel layer includes each property's address, use (single family, 2–4 units, etc.), owner and the owner's mailing address. A property counts as a "likely rental" when neither the owner's nor the taxpayer's address is the house itself. The site shows only the type of owner (Gonzaga, company or individual), never names. It's an estimate: a few houses may be second homes or family-owned rather than rentals.</p>
+      <h3>Walking time</h3>
+      <p>Calculated from straight-line distance to College Hall at 3 mph, plus 25% because streets aren't straight lines.</p>
+    </section>
+
+    <section class="card">
+      <h2>What's next</h2>
+      <ul>
+        <li><strong>Reviews from past tenants.</strong> Ratings for repairs, deposit returns, heating costs and pests, collected through a short survey at move-out in May and released only after the lease ends so students don't fear retaliation.</li>
+        <li><strong>City rental registry.</strong> Spokane requires landlords to register every rental. Matching against that list (through a public records request) would confirm which houses are legal rentals.</li>
+        <li><strong>"Follow this house."</strong> Get an email when a specific house on the map is listed.</li>
+        <li><strong>Paste-a-post.</strong> Paste a Facebook or group-chat housing post and have AI turn it into a listing automatically.</li>
+        <li><strong>Partner with GU Housing and Residence Life</strong> so this replaces the manual bulletin board instead of competing with it.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Built with</h2>
+      <p>HTML, CSS and JavaScript on <strong>Cloudflare Pages</strong>; <strong>GitHub Actions</strong> for the scheduled jobs; <strong>Cloudflare Pages Functions + KV</strong> for the sublet board and reports; <strong>Leaflet</strong> and OpenStreetMap for the map. Source code is on GitHub.</p>
+    </section>
+  </main>
+  <footer class="site">Not affiliated with Gonzaga University.</footer>
+
+  <script src="js/common.js"></script>
+  <script>
+    (async () => {
+      const s = await getJson("data/stats.json", {});
+      const parts = [];
+      if (s.listingsUpdated) parts.push(`Listings last updated ${niceDate(s.listingsUpdated)}`);
+      if (s.rentalsBuilt) parts.push(`rental map last rebuilt ${niceDate(s.rentalsBuilt)}`);
+      document.getElementById("last-runs").textContent = parts.length ? parts.join("; ") + "." : "";
+    })();
+  </script>
+</body>
+</html>

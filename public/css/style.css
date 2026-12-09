@@ -373,3 +373,59 @@ footer.site::after { content: "Est. 2026 · Spokane, WA"; display: block; margin
   h1 { font-size: 1.9rem; }
   .hero::after { right: 22px; bottom: 20px; width: 36px; height: 36px; clip-path: path("M18 0 C20 12 24 16 36 18 C24 20 20 24 18 36 C16 24 12 20 0 18 C12 16 16 12 18 0 Z"); }
 }
+
+/* ===================================================================
+   Dark Diner palette (final): four colors, one job each
+   #24372F dark green (header, banner, headings) · #F8F4EC cream (background)
+   #9FD3C0 mint (main accent, from the logo) · #E7A99A coral (sparkles only)
+   =================================================================== */
+:root {
+  --plum: #24372f;            /* headings, dark surfaces */
+  --teal: #2c3833;            /* body text */
+  --rasp: #2f5246;            /* buttons, links */
+  --sun: #f8f4ec;             /* cream */
+  --sky: #eaf5f0;             /* light mint tint */
+  --sky-c: #9fd3c0;
+  --mint-tint: #eaf5f0;
+  --bg: #f8f4ec;
+  --muted: #5c665f;
+  --line: #e5ddcf;
+  --good: #24372f;
+  --warn: #7a4a3c;
+  --warn-bg: #fbebe5;
+  --bad-bg: #fbebe5;
+}
+body { background: var(--bg); }
+
+header.site { background: var(--plum); box-shadow: 0 4px 18px rgba(36, 55, 47, .25); }
+header.site::after { background: conic-gradient(#f8f4ec 25%, #24372f 0 50%, #f8f4ec 0 75%, #24372f 0) 0 0 / 6px 6px; }
+header.site nav a { color: #f8f4ec; opacity: .85; }
+header.site nav a:hover { background: rgba(159, 211, 192, .16); opacity: 1; }
+header.site nav a[aria-current="page"] { background: var(--mint); color: var(--plum); box-shadow: none; opacity: 1; }
+
+.hero { background: var(--plum); color: #f8f4ec; }
+.hero h1 { color: #fff; }
+.hero p { color: #dfe9e4; }
+.hero .eyebrow { color: var(--mint); }
+.hero .btn { background: var(--mint); border-color: var(--mint); color: var(--plum); }
+.hero .btn:hover { background: #fff; border-color: #fff; color: var(--plum); }
+.hero .btn.ghost { background: transparent; border-color: var(--mint); color: #f8f4ec; }
+.hero .btn.ghost:hover { background: rgba(159, 211, 192, .15); color: #fff; }
+.hero::before { background: rgba(159, 211, 192, .18); }
+.hero::after { background: var(--coral); }
+
+.stats .stat:nth-child(odd) { background: var(--mint-tint); }
+.stats .stat:nth-child(even) { background: #fbebe5; }
+.stats .stat .n { color: var(--plum) !important; }
+
+.howto li { background: var(--mint-tint) !important; border-top-color: var(--plum) !important; }
+.howto li:nth-child(even) { background: #fbebe5 !important; border-top-color: var(--coral) !important; }
+
+.tool-link:nth-child(1) { border-top-color: var(--plum) !important; }
+.tool-link:nth-child(2) { border-top-color: var(--mint) !important; }
+.tool-link:nth-child(3) { border-top-color: var(--coral) !important; }
+
+.sublet .dates { background: var(--mint-tint); }
+.notice.warn { border-left-color: var(--coral); }
+.problem dt { color: var(--rasp); }
+footer.site::after { color: var(--rasp); }

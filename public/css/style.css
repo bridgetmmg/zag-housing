@@ -253,119 +253,123 @@ button:disabled { opacity: .5; cursor: default; }
 footer.site { color: var(--muted); font-size: .85rem; padding: 0 16px 32px; text-align: center; }
 
 /* ===================================================================
-   Retro diner layer (matches the 50s zigzag logo)
-   Lobster = sign script for page titles · Bebas Neue = menu-board caps
+   Mid-century layer: retro character, professional finish.
+   The logo carries the diner personality; the site around it stays calm.
+   Fraunces = refined retro serif for titles · Bebas Neue = small caps labels
+   Lobster appears only in the logo and the footer sign-off.
    =================================================================== */
 :root {
   --script: "Lobster", "Brush Script MT", cursive;
   --caps: "Bebas Neue", "Oswald", Impact, sans-serif;
-  --pop: 5px 5px 0 var(--mint);          /* hard offset shadow, like a printed sticker */
+  --title: "Fraunces", Georgia, serif;
+  --soft: 0 1px 2px rgba(58, 79, 72, .06), 0 8px 24px rgba(58, 79, 72, .08);
 }
 
-/* checkerboard strip under the header, like a diner floor */
+/* thin checkerboard under the header: a quiet nod to the diner */
 header.site::after {
-  height: 10px;
-  background:
-    conic-gradient(var(--plum) 25%, var(--sun) 0 50%, var(--plum) 0 75%, var(--sun) 0) 0 0 / 10px 10px;
+  height: 6px;
+  background: conic-gradient(var(--plum) 25%, var(--sun) 0 50%, var(--plum) 0 75%, var(--sun) 0) 0 0 / 6px 6px;
 }
-header.site nav a { font-family: var(--caps); font-size: 1.15rem; letter-spacing: .08em; font-weight: 400; padding: 5px 14px 3px; }
-header.site nav a[aria-current="page"] { box-shadow: 3px 3px 0 var(--mint); }
+header.site nav a { font-family: var(--caps); font-size: 1.1rem; letter-spacing: .1em; font-weight: 400; padding: 5px 14px 3px; }
+header.site nav a[aria-current="page"] { background: #fff; box-shadow: inset 0 -2px 0 var(--mint); }
 
 /* headings */
 h1, h2 { font-weight: 400; }
-h1 { font-family: var(--script); font-size: 2.5rem; color: var(--plum); text-shadow: 3px 3px 0 var(--mint); letter-spacing: .01em; }
-h2 { font-family: var(--caps); font-size: 1.9rem; letter-spacing: .06em; color: var(--plum); display: flex; align-items: center; gap: 10px; }
-h2::before {
-  content: ""; width: 18px; height: 18px; flex: none;
-  background: var(--coral);
-  clip-path: path("M9 0 C10 6 12 8 18 9 C12 10 10 12 9 18 C8 12 6 10 0 9 C6 8 8 6 9 0 Z");
+h1 {
+  font-family: var(--title); font-weight: 600; font-size: 2.4rem; letter-spacing: -.01em;
+  color: var(--plum); text-shadow: none; font-variation-settings: "SOFT" 60, "WONK" 0;
 }
-h3 { font-family: var(--caps); font-size: 1.3rem; letter-spacing: .06em; font-weight: 400; }
+h2 {
+  font-family: var(--caps); font-size: 1.55rem; letter-spacing: .1em; color: var(--plum);
+  display: flex; align-items: center; gap: 10px;
+}
+h2::before {
+  content: ""; width: 12px; height: 12px; flex: none; background: var(--coral);
+  clip-path: path("M6 0 C6.7 4 8 5.3 12 6 C8 6.7 6.7 8 6 12 C5.3 8 4 6.7 0 6 C4 5.3 5.3 4 6 0 Z");
+}
+h3 { font-family: var(--caps); font-size: 1.15rem; letter-spacing: .1em; font-weight: 400; color: var(--plum); }
 .results-head h2::before, .results-head h3::before { display: none; }
 
-/* cards: outlined with a hard mint offset shadow */
+/* cards: clean, soft shadow, one thin rule of color */
 .card {
-  border: 2px solid var(--plum);
-  border-top-width: 2px;
-  border-radius: 18px;
-  box-shadow: 6px 6px 0 var(--sky-c);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--plum);
+  border-radius: 16px;
+  box-shadow: var(--soft);
 }
-main > .card:nth-of-type(2n) { box-shadow: 6px 6px 0 var(--mint); }
+main > .card:nth-of-type(n) { border-top-color: var(--plum); }
+main > .card:nth-of-type(2n) { border-top-color: var(--mint); }
 
-/* hero: diner-sign title, sparkles instead of plain circles */
-.hero { border: 2px solid var(--plum); box-shadow: 8px 8px 0 var(--mint); }
-.hero h1 { font-family: var(--script); font-size: 3.3rem; color: var(--plum); text-shadow: 4px 4px 0 var(--mint); line-height: 1.05; }
+/* hero */
+.hero { border: 0; box-shadow: var(--soft); }
+.hero h1 {
+  font-family: var(--title); font-weight: 600; font-size: 3rem; line-height: 1.08;
+  color: var(--plum); text-shadow: none;
+}
+.hero p { max-width: 560px; }
 .hero::after {
-  width: 70px; height: 70px; right: 220px; bottom: 34px; border-radius: 0; background: var(--coral);
-  clip-path: path("M35 0 C39 24 46 31 70 35 C46 39 39 46 35 70 C31 46 24 39 0 35 C24 31 31 24 35 0 Z");
+  width: 54px; height: 54px; right: 230px; bottom: 40px; border-radius: 0; background: var(--coral); opacity: .9;
+  clip-path: path("M27 0 C30 18 36 24 54 27 C36 30 30 36 27 54 C24 36 18 30 0 27 C18 24 24 18 27 0 Z");
 }
-.hero .ctas .btn:nth-child(3) { position: relative; }
+.hero .eyebrow { font-family: var(--caps); letter-spacing: .18em; font-size: 1rem; color: var(--rasp); margin-bottom: 6px; }
 
-/* buttons: rounded pills with a hard shadow that "presses" on click */
+/* buttons: pills with crisp caps, soft depth */
 button, .btn {
-  font-family: var(--caps); font-weight: 400; font-size: 1.15rem; letter-spacing: .08em;
-  padding: 6px 20px 4px; border-width: 2px;
-  box-shadow: 3px 3px 0 var(--mint);
+  font-family: var(--caps); font-weight: 400; font-size: 1.1rem; letter-spacing: .1em;
+  padding: 7px 22px 5px; border-width: 2px; box-shadow: none;
 }
-button.small { font-size: 1rem; padding: 2px 12px 1px; box-shadow: 2px 2px 0 var(--mint); }
-button:hover:not(:disabled), .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--mint); }
-button:active:not(:disabled), .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--mint); }
-.hero .btn.ghost { border-color: var(--plum); }
+button.small { font-size: .95rem; padding: 3px 12px 1px; }
+button:hover:not(:disabled), .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(58, 79, 72, .18); }
+button:active:not(:disabled), .btn:active { transform: none; box-shadow: none; }
+.hero .btn.ghost { border-color: var(--rasp); }
 
-/* tool boxes on the home page */
-.tool-link { border: 2px solid var(--plum) !important; box-shadow: 4px 4px 0 var(--sky-c); }
-.tool-link:nth-child(2) { box-shadow: 4px 4px 0 var(--mint); }
-.tool-link:nth-child(3) { box-shadow: 4px 4px 0 var(--sun); }
-.tool-link:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--mint); }
-.tool-link strong { font-family: var(--caps); font-size: 1.5rem; font-weight: 400; letter-spacing: .06em; }
+/* tool boxes */
+.tool-link { border: 1px solid var(--line) !important; box-shadow: none; border-top: 3px solid var(--mint) !important; }
+.tool-link:nth-child(1) { border-top-color: var(--plum) !important; }
+.tool-link:nth-child(3) { border-top-color: var(--coral) !important; }
+.tool-link:hover { transform: translateY(-3px); box-shadow: var(--soft); }
+.tool-link strong { font-family: var(--caps); font-size: 1.35rem; font-weight: 400; letter-spacing: .08em; }
 
-/* stats look like menu-board prices */
-.stat { border: 2px solid var(--plum); box-shadow: 3px 3px 0 var(--sky-c); }
-.stat .n { font-family: var(--caps); font-size: 2.6rem; letter-spacing: .03em; }
+/* stats: menu-board numbers, clean tiles */
+.stat { border: 0; box-shadow: none; }
+.stat .n { font-family: var(--caps); font-size: 2.5rem; letter-spacing: .03em; }
 .stat .l { font-weight: 500; }
 
-.problem dt { font-family: var(--caps); font-size: 1.15rem; font-weight: 400; letter-spacing: .1em; }
+.problem dt { font-family: var(--caps); font-size: 1.05rem; font-weight: 400; letter-spacing: .12em; color: var(--rasp); }
 
-/* listings: prices on the menu board */
-.listing { border: 2px solid var(--plum); border-left-width: 2px; box-shadow: 4px 4px 0 var(--sky-c); }
-.listing:hover { transform: translate(-2px, -3px); box-shadow: 7px 7px 0 var(--mint); border-left-color: var(--plum); }
-.listing .price { font-family: var(--caps); font-size: 2.3rem; letter-spacing: .03em; color: var(--plum); }
+/* listings */
+.listing { border: 1px solid var(--line); border-left: 1px solid var(--line); box-shadow: var(--soft); }
+.listing:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(58, 79, 72, .06), 0 16px 32px rgba(58, 79, 72, .12); border-color: var(--mint); }
+.listing .price { font-family: var(--caps); font-size: 2.2rem; letter-spacing: .03em; color: var(--plum); }
 .listing .per { font-family: Inter, system-ui, sans-serif; letter-spacing: 0; }
-.chip { font-family: var(--caps); font-size: .95rem; font-weight: 400; letter-spacing: .07em; padding: 3px 10px 1px; border: 1.5px solid rgba(58, 79, 72, .25); }
-.chip.good { background: var(--mint-tint); border-color: var(--mint); }
+.chip { font-family: Inter, system-ui, sans-serif; font-size: .76rem; font-weight: 600; letter-spacing: 0; padding: 2px 9px; border: 0; }
+.chip.good { background: var(--mint-tint); }
 
 /* forms */
-label { font-family: var(--caps); font-size: 1.05rem; font-weight: 400; letter-spacing: .07em; }
+label { font-family: var(--caps); font-size: 1rem; font-weight: 400; letter-spacing: .1em; }
 .check { font-family: Inter, system-ui, sans-serif; font-size: .92rem; letter-spacing: 0; }
-input, select, textarea { border-color: rgba(58, 79, 72, .35); border-radius: 10px; }
+input, select, textarea { border: 1px solid rgba(58, 79, 72, .28); border-radius: 10px; }
 
 /* how-it-works steps */
-.howto li { border: 2px solid var(--plum); border-top-width: 6px; box-shadow: 3px 3px 0 var(--sky-c); }
-.howto li strong { font-family: var(--caps); font-size: 1.25rem; font-weight: 400; letter-spacing: .06em; }
+.howto li { border: 0; border-top: 3px solid var(--plum); box-shadow: none; border-radius: 12px; }
+.howto li strong { font-family: var(--caps); font-size: 1.15rem; font-weight: 400; letter-spacing: .08em; }
 
 /* sparkle bullets */
 main ul { list-style: none; padding-left: 4px; }
-main ul li { position: relative; padding-left: 26px; margin-bottom: 8px; }
-main ul li::before { content: "✦"; position: absolute; left: 0; top: -1px; color: var(--coral); font-size: 1.1rem; }
+main ul li { position: relative; padding-left: 24px; margin-bottom: 8px; }
+main ul li::before { content: "✦"; position: absolute; left: 0; top: 0; color: var(--coral); font-size: .9rem; }
 
-/* sublet dates as a ticket stub */
-.sublet .dates { font-family: var(--caps); font-size: 1.15rem; font-weight: 400; letter-spacing: .06em; border: 1.5px dashed var(--plum); background: var(--sun); padding: 2px 10px 0; }
+.sublet .dates { font-family: var(--caps); font-size: 1.05rem; font-weight: 400; letter-spacing: .08em; border: 0; background: var(--sun); padding: 3px 10px 1px; }
 
 .legend label { font-family: Inter, system-ui, sans-serif; font-size: .9rem; letter-spacing: 0; font-weight: 500; }
-#map { border: 2px solid var(--plum); box-shadow: 6px 6px 0 var(--mint); }
+#map { border: 1px solid var(--line); box-shadow: var(--soft); }
 
-/* footer: checkerboard and a sign-off */
-footer.site { position: relative; padding-top: 30px; font-family: var(--caps); font-size: 1rem; letter-spacing: .1em; }
-footer.site::before {
-  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
-  background: conic-gradient(var(--plum) 25%, var(--sun) 0 50%, var(--plum) 0 75%, var(--sun) 0) 0 0 / 10px 10px;
-}
-footer.site::after { content: "✦  Est. 2026 · Spokane, WA  ✦"; display: block; margin-top: 8px; font-family: var(--script); font-size: 1.3rem; letter-spacing: .02em; color: var(--rasp); }
-footer.site { padding-bottom: 36px; }
+/* footer */
+footer.site { border-top: 1px solid var(--line); padding-top: 26px; padding-bottom: 34px; font-size: .82rem; }
+footer.site::after { content: "Est. 2026 · Spokane, WA"; display: block; margin-top: 6px; font-family: var(--script); font-size: 1.15rem; color: var(--rasp); }
 
 @media (max-width: 600px) {
-  .hero h1 { font-size: 2.5rem; }
-  h1 { font-size: 2.1rem; }
-  .hero::after { right: 24px; bottom: 18px; width: 46px; height: 46px; clip-path: path("M23 0 C26 16 30 20 46 23 C30 26 26 30 23 46 C20 30 16 26 0 23 C16 20 20 16 23 0 Z"); }
+  .hero h1 { font-size: 2.2rem; }
+  h1 { font-size: 1.9rem; }
+  .hero::after { right: 22px; bottom: 20px; width: 36px; height: 36px; clip-path: path("M18 0 C20 12 24 16 36 18 C24 20 20 24 18 36 C16 24 12 20 0 18 C12 16 16 12 18 0 Z"); }
 }
-main > .card:nth-of-type(n) { border-top-color: var(--plum); }

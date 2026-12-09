@@ -37,7 +37,7 @@ async function main() {
     process.exit(1);
   }
 
-  const today = new Date().toISOString().slice(0, 10);
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
   const prev = await readJson("public/data/listings.json", { listings: [] });
   const { listings, added, removed } = mergeListings(prev.listings, fetched, today);
 

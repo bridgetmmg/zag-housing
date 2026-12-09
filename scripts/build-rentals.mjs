@@ -67,7 +67,7 @@ async function main() {
   if (rentals.length < 50) throw new Error(`Only ${rentals.length} rentals found; something looks wrong, so nothing was saved.`);
   const counts = rentals.reduce((acc, r) => ((acc[r.owner] = (acc[r.owner] || 0) + 1), acc), {});
   const out = {
-    built: new Date().toISOString().slice(0, 10),
+    built: new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" }),
     source: "Spokane County Assessor parcel data",
     parcelsChecked: ids.length,
     count: rentals.length,

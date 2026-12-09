@@ -50,7 +50,7 @@ function card(l) {
         ${n ? `<span class="chip bad">${n} student${n > 1 ? "s" : ""} say it's rented</span>` : ""}
       </div>
       ${l.listedDate ? `<div class="small muted">Listed ${niceDate(l.listedDate)}</div>` : ""}
-      <div class="contact">${contact || '<span class="muted">No contact info in the listing.</span>'}</div>
+      <div class="contact">${contact || `<a href="https://www.google.com/search?q=${encodeURIComponent('"' + l.address.split(",")[0] + '" Spokane for rent')}" target="_blank" rel="noopener">Find the landlord's listing →</a>`}</div>
       <div class="actions">
         <a class="small" href="${maps}" target="_blank" rel="noopener">Open in Maps</a>
         <a class="small" href="map.html#${encodeURIComponent(l.id)}">Show on rental map</a>

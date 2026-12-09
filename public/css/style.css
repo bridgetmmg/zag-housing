@@ -66,12 +66,12 @@ header.site .wrap {
 header.site .brand {
   font-family: "DM Serif Display", Georgia, serif;
   font-size: 1.55rem; color: var(--plum); text-decoration: none; letter-spacing: .3px;
-  display: flex; align-items: center; gap: 8px;
+  display: flex; align-items: center; gap: 10px;
 }
-header.site .brand::before {
-  content: ""; width: 14px; height: 14px; border-radius: 50%;
-  background: var(--rasp); box-shadow: 0 0 0 4px rgba(255, 255, 255, .55);
-}
+header.site .brand img { display: block; filter: drop-shadow(0 2px 4px rgba(58, 79, 72, .2)); transition: transform .3s; }
+header.site .brand:hover img { transform: rotate(-8deg) scale(1.06); }
+header.site .brand span { line-height: 1; }
+header.site .brand em { font-style: italic; color: var(--rasp); }
 header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
 header.site nav a {
   color: var(--plum); text-decoration: none; font-weight: 600; font-size: .95rem;

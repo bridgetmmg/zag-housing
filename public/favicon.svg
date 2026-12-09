@@ -2,5 +2,4 @@
   <rect width="64" height="64" rx="14" fill="#24372f"/>
   <path d="M17 17 H45 L17 47 H47" fill="none" stroke="#9fd3c0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(2.5 2.5)"/>
   <path d="M17 17 H45 L17 47 H47" fill="none" stroke="#f8f4ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path transform="translate(51 20) scale(.62)" d="M0 -15 C2 -4 4 -2 15 0 C4 2 2 4 0 15 C-2 4 -4 2 -15 0 C-4 -2 -2 -4 0 -15 Z" fill="#e7a99a"/>
 </svg>

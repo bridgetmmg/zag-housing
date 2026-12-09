@@ -429,3 +429,6 @@ header.site nav a[aria-current="page"] { background: var(--mint); color: var(--p
 .notice.warn { border-left-color: var(--coral); }
 .problem dt { color: var(--rasp); }
 footer.site::after { color: var(--rasp); }
+
+/* no checkerboard strip */
+header.site::after, footer.site::before { display: none; content: none; }

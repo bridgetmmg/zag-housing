@@ -8,7 +8,7 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 const campusIcon = L.divIcon({
   className: "",
-  html: '<div style="width:34px;height:34px;border-radius:50%;background:#ffbc42;border:3px solid #fff;box-shadow:0 2px 8px #8f2d5666;display:flex;align-items:center;justify-content:center;font:700 12px Inter,system-ui,sans-serif;color:#8f2d56">GU</div>',
+  html: '<div style="width:34px;height:34px;border-radius:50%;background:#f2e4de;border:3px solid #566946;box-shadow:0 2px 8px #3f4e3366;display:flex;align-items:center;justify-content:center;font:700 12px Inter,system-ui,sans-serif;color:#3f4e33">GU</div>',
   iconSize: [34, 34],
   iconAnchor: [17, 17],
 });
@@ -20,9 +20,9 @@ const layers = { listed: L.layerGroup(), gu: L.layerGroup(), rentals: L.layerGro
 Object.values(layers).forEach((g) => g.addTo(map));
 
 const style = {
-  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#d81159", fillOpacity: 1 },
-  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#8f2d56", fillOpacity: 0.95 },
-  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#218380", fillOpacity: 0.7 },
+  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#3f4e33", fillOpacity: 1 },
+  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#84807c", fillOpacity: 0.95 },
+  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#8fa39a", fillOpacity: 0.85 },
 };
 
 function titleCase(s) {

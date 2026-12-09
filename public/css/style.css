@@ -251,3 +251,121 @@ button:disabled { opacity: .5; cursor: default; }
 .verified { color: var(--good); font-weight: 700; font-size: .8rem; }
 .hidden { display: none !important; }
 footer.site { color: var(--muted); font-size: .85rem; padding: 0 16px 32px; text-align: center; }
+
+/* ===================================================================
+   Retro diner layer (matches the 50s zigzag logo)
+   Lobster = sign script for page titles · Bebas Neue = menu-board caps
+   =================================================================== */
+:root {
+  --script: "Lobster", "Brush Script MT", cursive;
+  --caps: "Bebas Neue", "Oswald", Impact, sans-serif;
+  --pop: 5px 5px 0 var(--mint);          /* hard offset shadow, like a printed sticker */
+}
+
+/* checkerboard strip under the header, like a diner floor */
+header.site::after {
+  height: 10px;
+  background:
+    conic-gradient(var(--plum) 25%, var(--sun) 0 50%, var(--plum) 0 75%, var(--sun) 0) 0 0 / 10px 10px;
+}
+header.site nav a { font-family: var(--caps); font-size: 1.15rem; letter-spacing: .08em; font-weight: 400; padding: 5px 14px 3px; }
+header.site nav a[aria-current="page"] { box-shadow: 3px 3px 0 var(--mint); }
+
+/* headings */
+h1, h2 { font-weight: 400; }
+h1 { font-family: var(--script); font-size: 2.5rem; color: var(--plum); text-shadow: 3px 3px 0 var(--mint); letter-spacing: .01em; }
+h2 { font-family: var(--caps); font-size: 1.9rem; letter-spacing: .06em; color: var(--plum); display: flex; align-items: center; gap: 10px; }
+h2::before {
+  content: ""; width: 18px; height: 18px; flex: none;
+  background: var(--coral);
+  clip-path: path("M9 0 C10 6 12 8 18 9 C12 10 10 12 9 18 C8 12 6 10 0 9 C6 8 8 6 9 0 Z");
+}
+h3 { font-family: var(--caps); font-size: 1.3rem; letter-spacing: .06em; font-weight: 400; }
+.results-head h2::before, .results-head h3::before { display: none; }
+
+/* cards: outlined with a hard mint offset shadow */
+.card {
+  border: 2px solid var(--plum);
+  border-top-width: 2px;
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--sky-c);
+}
+main > .card:nth-of-type(2n) { box-shadow: 6px 6px 0 var(--mint); }
+
+/* hero: diner-sign title, sparkles instead of plain circles */
+.hero { border: 2px solid var(--plum); box-shadow: 8px 8px 0 var(--mint); }
+.hero h1 { font-family: var(--script); font-size: 3.3rem; color: var(--plum); text-shadow: 4px 4px 0 var(--mint); line-height: 1.05; }
+.hero::after {
+  width: 70px; height: 70px; right: 220px; bottom: 34px; border-radius: 0; background: var(--coral);
+  clip-path: path("M35 0 C39 24 46 31 70 35 C46 39 39 46 35 70 C31 46 24 39 0 35 C24 31 31 24 35 0 Z");
+}
+.hero .ctas .btn:nth-child(3) { position: relative; }
+
+/* buttons: rounded pills with a hard shadow that "presses" on click */
+button, .btn {
+  font-family: var(--caps); font-weight: 400; font-size: 1.15rem; letter-spacing: .08em;
+  padding: 6px 20px 4px; border-width: 2px;
+  box-shadow: 3px 3px 0 var(--mint);
+}
+button.small { font-size: 1rem; padding: 2px 12px 1px; box-shadow: 2px 2px 0 var(--mint); }
+button:hover:not(:disabled), .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--mint); }
+button:active:not(:disabled), .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--mint); }
+.hero .btn.ghost { border-color: var(--plum); }
+
+/* tool boxes on the home page */
+.tool-link { border: 2px solid var(--plum) !important; box-shadow: 4px 4px 0 var(--sky-c); }
+.tool-link:nth-child(2) { box-shadow: 4px 4px 0 var(--mint); }
+.tool-link:nth-child(3) { box-shadow: 4px 4px 0 var(--sun); }
+.tool-link:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--mint); }
+.tool-link strong { font-family: var(--caps); font-size: 1.5rem; font-weight: 400; letter-spacing: .06em; }
+
+/* stats look like menu-board prices */
+.stat { border: 2px solid var(--plum); box-shadow: 3px 3px 0 var(--sky-c); }
+.stat .n { font-family: var(--caps); font-size: 2.6rem; letter-spacing: .03em; }
+.stat .l { font-weight: 500; }
+
+.problem dt { font-family: var(--caps); font-size: 1.15rem; font-weight: 400; letter-spacing: .1em; }
+
+/* listings: prices on the menu board */
+.listing { border: 2px solid var(--plum); border-left-width: 2px; box-shadow: 4px 4px 0 var(--sky-c); }
+.listing:hover { transform: translate(-2px, -3px); box-shadow: 7px 7px 0 var(--mint); border-left-color: var(--plum); }
+.listing .price { font-family: var(--caps); font-size: 2.3rem; letter-spacing: .03em; color: var(--plum); }
+.listing .per { font-family: Inter, system-ui, sans-serif; letter-spacing: 0; }
+.chip { font-family: var(--caps); font-size: .95rem; font-weight: 400; letter-spacing: .07em; padding: 3px 10px 1px; border: 1.5px solid rgba(58, 79, 72, .25); }
+.chip.good { background: var(--mint-tint); border-color: var(--mint); }
+
+/* forms */
+label { font-family: var(--caps); font-size: 1.05rem; font-weight: 400; letter-spacing: .07em; }
+.check { font-family: Inter, system-ui, sans-serif; font-size: .92rem; letter-spacing: 0; }
+input, select, textarea { border-color: rgba(58, 79, 72, .35); border-radius: 10px; }
+
+/* how-it-works steps */
+.howto li { border: 2px solid var(--plum); border-top-width: 6px; box-shadow: 3px 3px 0 var(--sky-c); }
+.howto li strong { font-family: var(--caps); font-size: 1.25rem; font-weight: 400; letter-spacing: .06em; }
+
+/* sparkle bullets */
+main ul { list-style: none; padding-left: 4px; }
+main ul li { position: relative; padding-left: 26px; margin-bottom: 8px; }
+main ul li::before { content: "✦"; position: absolute; left: 0; top: -1px; color: var(--coral); font-size: 1.1rem; }
+
+/* sublet dates as a ticket stub */
+.sublet .dates { font-family: var(--caps); font-size: 1.15rem; font-weight: 400; letter-spacing: .06em; border: 1.5px dashed var(--plum); background: var(--sun); padding: 2px 10px 0; }
+
+.legend label { font-family: Inter, system-ui, sans-serif; font-size: .9rem; letter-spacing: 0; font-weight: 500; }
+#map { border: 2px solid var(--plum); box-shadow: 6px 6px 0 var(--mint); }
+
+/* footer: checkerboard and a sign-off */
+footer.site { position: relative; padding-top: 30px; font-family: var(--caps); font-size: 1rem; letter-spacing: .1em; }
+footer.site::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
+  background: conic-gradient(var(--plum) 25%, var(--sun) 0 50%, var(--plum) 0 75%, var(--sun) 0) 0 0 / 10px 10px;
+}
+footer.site::after { content: "✦  Est. 2026 · Spokane, WA  ✦"; display: block; margin-top: 8px; font-family: var(--script); font-size: 1.3rem; letter-spacing: .02em; color: var(--rasp); }
+footer.site { padding-bottom: 36px; }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.5rem; }
+  h1 { font-size: 2.1rem; }
+  .hero::after { right: 24px; bottom: 18px; width: 46px; height: 46px; clip-path: path("M23 0 C26 16 30 20 46 23 C30 26 26 30 23 46 C20 30 16 26 0 23 C16 20 20 16 23 0 Z"); }
+}
+main > .card:nth-of-type(n) { border-top-color: var(--plum); }

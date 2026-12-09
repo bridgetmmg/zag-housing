@@ -1,16 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Zag Housing">
-  <!-- badge -->
-  <circle cx="24" cy="24" r="23" fill="#ffffff"/>
-  <circle cx="24" cy="24" r="21.5" fill="none" stroke="#4f6b62" stroke-width="1.5"/>
-  <!-- chimney -->
-  <rect x="30.5" y="11" width="4" height="7" rx="1" fill="#3a4f48"/>
-  <!-- house body -->
-  <path d="M13 23.5 L24 14 L35 23.5 V34.5 a2 2 0 0 1 -2 2 H15 a2 2 0 0 1 -2 -2 Z" fill="#4f6b62"/>
-  <!-- roof line -->
-  <path d="M9.5 24.5 L24 12 L38.5 24.5" fill="none" stroke="#3a4f48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- door -->
-  <path d="M21 36.5 V29.5 a3 3 0 0 1 6 0 V36.5 Z" fill="#f2e4de"/>
-  <!-- window with a Z -->
-  <rect x="17" y="23" width="5" height="4.5" rx="1" fill="#c1cec9"/>
-  <rect x="26" y="23" width="5" height="4.5" rx="1" fill="#c1cec9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#f2e4de"/>
+  <path d="M17 17 H45 L17 47 H47" fill="none" stroke="#9fd3c0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(2.5 2.5)"/>
+  <path d="M17 17 H45 L17 47 H47" fill="none" stroke="#4f6b62" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path transform="translate(51 20) scale(.62)" d="M0 -15 C2 -4 4 -2 15 0 C4 2 2 4 0 15 C-2 4 -4 2 -15 0 C-4 -2 -2 -4 0 -15 Z" fill="#e7a99a"/>
 </svg>

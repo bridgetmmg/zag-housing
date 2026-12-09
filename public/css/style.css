@@ -61,17 +61,15 @@ header.site::after {
 }
 header.site .wrap {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 8px 20px; padding-top: 14px; padding-bottom: 14px;
+  gap: 8px 20px; padding-top: 8px; padding-bottom: 8px;
 }
 header.site .brand {
   font-family: "DM Serif Display", Georgia, serif;
   font-size: 1.55rem; color: var(--plum); text-decoration: none; letter-spacing: .3px;
   display: flex; align-items: center; gap: 10px;
 }
-header.site .brand img { display: block; filter: drop-shadow(0 2px 4px rgba(58, 79, 72, .2)); transition: transform .3s; }
-header.site .brand:hover img { transform: rotate(-8deg) scale(1.06); }
-header.site .brand span { line-height: 1; }
-header.site .brand em { font-style: italic; color: var(--rasp); }
+header.site .brand img { display: block; height: 68px; width: auto; transition: transform .3s; }
+header.site .brand:hover img { transform: rotate(-3deg) scale(1.04); }
 header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
 header.site nav a {
   color: var(--plum); text-decoration: none; font-weight: 600; font-size: .95rem;

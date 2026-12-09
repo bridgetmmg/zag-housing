@@ -1,6 +1,17 @@
 {
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-09",
+   "active": 120,
+   "added": 120,
+   "removed": 0
+  }
+ ],
  "totalRemoved": 0,
  "rentalsBuilt": "2026-12-08",
- "rentalCount": 1154
+ "rentalCount": 1154,
+ "listingsUpdated": "2026-12-09",
+ "activeListings": 120,
+ "addedLastRun": 120,
+ "removedLastRun": 0
 }

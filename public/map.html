@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rental Map · Zag Housing</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -24,13 +27,13 @@
   <main class="wrap">
     <section class="card">
       <h1>Rental Map</h1>
-      <p class="lead">Every house in the Logan neighborhood whose owner doesn't live there, found automatically in Spokane County property records. These are the houses that turn over to students, including the ones that never get advertised. Houses listed for rent right now are in blue.</p>
+      <p class="lead">Every house in the Logan neighborhood whose owner doesn't live there, found automatically in Spokane County property records. These are the houses that turn over to students, including the ones that never get advertised. Houses listed for rent right now are in pink.</p>
       <div id="empty-note" class="notice warn hidden">The rental directory hasn't been built yet. Run the "Build rental directory" workflow in GitHub Actions (see the README).</div>
 
       <div class="legend">
-        <label><input type="checkbox" id="show-listed" checked> <span class="dot" style="background:#2e5e9e"></span> <span>Listed for rent now (<span id="n-listed">0</span>)</span></label>
-        <label><input type="checkbox" id="show-gu" checked> <span class="dot" style="background:#7a3fb0"></span> <span>Gonzaga-owned (<span id="n-gu">0</span>)</span></label>
-        <label><input type="checkbox" id="show-rentals" checked> <span class="dot" style="background:#8a94a3"></span> <span>Likely rental, not listed (<span id="n-rentals">0</span>)</span></label>
+        <label><input type="checkbox" id="show-listed" checked> <span class="dot" style="background:#d81159"></span> <span>Listed for rent now (<span id="n-listed">0</span>)</span></label>
+        <label><input type="checkbox" id="show-gu" checked> <span class="dot" style="background:#8f2d56"></span> <span>Gonzaga-owned (<span id="n-gu">0</span>)</span></label>
+        <label><input type="checkbox" id="show-rentals" checked> <span class="dot" style="background:#218380"></span> <span>Likely rental, not listed (<span id="n-rentals">0</span>)</span></label>
       </div>
       <div id="map" role="region" aria-label="Map of rentals near Gonzaga"></div>
       <p class="small muted" id="built"></p>

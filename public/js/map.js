@@ -6,7 +6,13 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution: "© OpenStreetMap contributors",
 }).addTo(map);
 
-L.marker([GU.lat, GU.lng], { title: "Gonzaga University" })
+const campusIcon = L.divIcon({
+  className: "",
+  html: '<div style="width:34px;height:34px;border-radius:50%;background:#ffbc42;border:3px solid #fff;box-shadow:0 2px 8px #8f2d5666;display:flex;align-items:center;justify-content:center;font:700 12px Inter,system-ui,sans-serif;color:#8f2d56">GU</div>',
+  iconSize: [34, 34],
+  iconAnchor: [17, 17],
+});
+L.marker([GU.lat, GU.lng], { title: "Gonzaga University", icon: campusIcon, zIndexOffset: 1000 })
   .addTo(map)
   .bindPopup("<strong>Gonzaga University</strong><br>College Hall");
 
@@ -14,9 +20,9 @@ const layers = { listed: L.layerGroup(), gu: L.layerGroup(), rentals: L.layerGro
 Object.values(layers).forEach((g) => g.addTo(map));
 
 const style = {
-  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#2e5e9e", fillOpacity: 1 },
-  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#7a3fb0", fillOpacity: 0.95 },
-  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#8a94a3", fillOpacity: 0.85 },
+  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#d81159", fillOpacity: 1 },
+  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#8f2d56", fillOpacity: 0.95 },
+  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#218380", fillOpacity: 0.7 },
 };
 
 function titleCase(s) {

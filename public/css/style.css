@@ -432,3 +432,12 @@ footer.site::after { color: var(--rasp); }
 
 /* no checkerboard strip */
 header.site::after, footer.site::before { display: none; content: none; }
+
+/* no stars anywhere */
+.hero::after { display: none; content: none; }
+h2::before { display: none; content: none; }
+main ul li::before {
+  content: ""; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--mint); top: .62em;
+}
+main ul li { padding-left: 20px; }

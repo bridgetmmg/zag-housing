@@ -542,3 +542,24 @@ dialog#compare::backdrop { background: rgba(36, 55, 47, .45); }
 .tracker-table th, .tracker-table td { padding: 5px 14px 5px 0; text-align: left; border-bottom: 1px solid var(--line); }
 .tracker-table th { font-family: var(--caps); font-weight: 400; letter-spacing: .08em; color: var(--plum); }
 .tracker-note { font-size: .85rem; color: var(--muted); margin: 10px 0 0; }
+
+/* ---------- Assignment structure ---------- */
+.hero .hero-title {
+  font-family: var(--title); font-weight: 600; font-size: 3rem; line-height: 1.08; letter-spacing: -.01em;
+  color: #fff; text-transform: none; display: block; margin: 0 0 10px;
+}
+@media (max-width: 600px) { .hero .hero-title { font-size: 2.2rem; } }
+.problem dd.fill { padding: 6px 10px; border-radius: 8px; }
+footer.site .footer-name { font-family: var(--title); font-weight: 600; font-size: 1.35rem; color: var(--plum); letter-spacing: 0; margin-bottom: 4px; }
+footer.site > div { margin-bottom: 4px; }
+footer.site a { color: var(--rasp); }
+
+/* floating "back to presentation" pill when opened from the deck */
+.deck-back {
+  position: fixed; left: 16px; bottom: 16px; z-index: 1200;
+  background: var(--plum); color: #f8f4ec; text-decoration: none;
+  font-family: var(--caps); letter-spacing: .1em; font-size: 1.05rem;
+  padding: 8px 16px 6px; border-radius: 99px; box-shadow: 0 8px 20px rgba(36, 55, 47, .3);
+}
+.deck-back:hover { color: var(--mint); }
+body.has-shortlist .deck-back { bottom: 84px; }

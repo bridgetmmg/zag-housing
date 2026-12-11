@@ -50,9 +50,13 @@ Without this step, the sublet board accepts only Gonzaga email addresses but can
 2. Policy: **Allow**, rule **Emails ending in** `@zagmail.gonzaga.edu`. Login method: **One-time PIN**.
 3. Posts made after sign-in show **✓ Verified Gonzaga**.
 
-## Before submitting
-- Fill in your audit numbers in `public/js/config.js`. They appear under "How I know it's real" on the home page.
-- Replace the two highlighted placeholder paragraphs in "Did it work?" in `public/index.html` with your own results.
+## Before submitting (BMIS 235 final)
+The home page follows the required order: **The Problem → The Solution → Did it work? → name in the footer**.
+Replace every highlighted `[Bridget: …]` placeholder with your own words (the course requires the problem statement and results to be written without AI):
+- `public/index.html`: the three problem lines (`#problem`) and the three "Did it work?" answers (`#did-it-work`).
+- `public/presentation.html`: the three takeaways. The deck's problem lines are copied automatically from the home page, so they always match word for word.
+
+The presentation is at `/presentation.html` (linked from the home page footer). "The solution" card opens the live site with a **← Back to presentation** button; "Takeaways" opens the second slide. Arrow keys also switch slides.
 
 ## Data and privacy
 - **Listings:** RentCast API. Always confirm details with the landlord.

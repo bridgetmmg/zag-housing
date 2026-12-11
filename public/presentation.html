@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bridget Grady · Zag Housing · BMIS 235 Final</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:opsz,wght,SOFT@9..144,600,60&family=Inter:wght@400;500;600;700&display=swap">
+  <style>
+    :root { --dark: #24372f; --cream: #f8f4ec; --mint: #9fd3c0; --mint-tint: #eaf5f0; --coral: #e7a99a; --text: #2c3833; --muted: #5c665f; --line: #e5ddcf; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body { background: var(--cream); color: var(--text); font-family: Inter, system-ui, sans-serif; line-height: 1.5; }
+    .slide { min-height: 100vh; display: none; flex-direction: column; padding: 4vh 5vw 3vh; }
+    .slide.active { display: flex; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 2px solid var(--dark); padding-bottom: 2.2vh; }
+    .who h1 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1; margin: 0; color: var(--dark); }
+    .who .sub { font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .14em; font-size: clamp(1rem, 1.6vw, 1.35rem); color: #2f5246; margin-top: 8px; }
+    .logo { height: clamp(56px, 8vw, 92px); background: var(--dark); border-radius: 16px; padding: 10px 14px; }
+    .logo img { height: 100%; display: block; }
+    .body { flex: 1; display: grid; grid-template-columns: 1.35fr 1fr; gap: 4vw; align-items: center; padding-top: 3vh; }
+    .lines dt { font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .12em; font-size: clamp(1.1rem, 1.7vw, 1.5rem); color: #2f5246; margin-top: 2.4vh; }
+    .lines dt:first-child { margin-top: 0; }
+    .lines dd { margin: 2px 0 0; font-size: clamp(1rem, 1.55vw, 1.35rem); }
+    .lines dd.fill, .take dd.fill { background: #fbebe5; border-radius: 8px; padding: 4px 10px; color: #7a4a3c; }
+    .cards { display: grid; gap: 2.4vh; }
+    .card {
+      display: block; text-decoration: none; color: var(--text); background: #fff;
+      border: 1px solid var(--line); border-top: 6px solid var(--mint); border-radius: 18px;
+      padding: 3vh 2vw; box-shadow: 0 1px 2px rgba(36,55,47,.06), 0 10px 28px rgba(36,55,47,.1);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card.coral { border-top-color: var(--coral); }
+    .card:hover, .card:focus-visible { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(36,55,47,.06), 0 18px 36px rgba(36,55,47,.16); outline: none; }
+    .card strong { display: block; font-family: "Bebas Neue", Impact, sans-serif; font-weight: 400; letter-spacing: .08em; font-size: clamp(1.8rem, 3vw, 2.6rem); color: var(--dark); line-height: 1; }
+    .card span { display: block; margin-top: 8px; color: var(--muted); font-size: clamp(.95rem, 1.3vw, 1.15rem); }
+    .take { max-width: 1000px; padding-top: 4vh; flex: 1; }
+    .take dt { font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .1em; font-size: clamp(1.4rem, 2.3vw, 2rem); color: var(--dark); margin-top: 3.5vh; }
+    .take dt:first-child { margin-top: 0; }
+    .take dd { margin: 4px 0 0; font-size: clamp(1.05rem, 1.7vw, 1.45rem); }
+    .foot { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: .9rem; padding-top: 2vh; }
+    .foot a, .back { color: #2f5246; font-weight: 600; }
+    .back { font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .1em; font-size: 1.3rem; text-decoration: none; }
+    @media (max-width: 800px) { .body { grid-template-columns: 1fr; } .card { padding: 20px; } }
+    @media print { .slide { display: flex !important; page-break-after: always; } }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: landing hub -->
+  <section class="slide" id="home" aria-label="Landing slide">
+    <div class="top">
+      <div class="who">
+        <h1>Bridget Grady</h1>
+        <div class="sub">BMIS 235 · Final Project · Zag Housing</div>
+      </div>
+      <div class="logo"><img src="img/logo-light.svg" alt="Zag Housing"></div>
+    </div>
+    <div class="body">
+      <!-- These three lines are copied automatically from the home page, so they always match word for word. -->
+      <dl class="lines" id="deck-lines">
+        <dt>The problem:</dt><dd>…</dd>
+        <dt>How I found it:</dt><dd>…</dd>
+        <dt>What "fixed" looks like:</dt><dd>…</dd>
+      </dl>
+      <div class="cards">
+        <a class="card" href="index.html?deck=1#solution">
+          <strong>The solution →</strong>
+          <span>Opens the live site. Show it working on the real problem, then come back.</span>
+        </a>
+        <a class="card coral" href="#takeaways">
+          <strong>Takeaways →</strong>
+          <span>What this made me think, the biggest lesson, and the hardest part.</span>
+        </a>
+      </div>
+    </div>
+    <div class="foot"><span>Zag Housing · Gonzaga University</span><a href="index.html">Live site</a></div>
+  </section>
+
+  <!-- SLIDE 2: takeaways (Bridget's own words) -->
+  <section class="slide" id="takeaways" aria-label="Takeaways slide">
+    <div class="top">
+      <div class="who">
+        <h1>Takeaways</h1>
+        <div class="sub">Bridget Grady · Zag Housing</div>
+      </div>
+      <div class="logo"><img src="img/logo-light.svg" alt="Zag Housing"></div>
+    </div>
+    <dl class="take">
+      <dt>What did this make me think?</dt>
+      <dd class="fill">[Bridget: what do you see differently now about the problem, or about building things?]</dd>
+      <dt>The biggest lesson</dt>
+      <dd class="fill">[Bridget: what would you tell someone starting this project tomorrow?]</dd>
+      <dt>The hardest part</dt>
+      <dd class="fill">[Bridget: what was hardest, and how did you get through it?]</dd>
+    </dl>
+    <div class="foot"><a class="back" href="#home">← Back to home</a><span>Bridget Grady</span></div>
+  </section>
+
+  <script>
+    // Show one slide at a time based on the URL hash (#home or #takeaways).
+    function show() {
+      const id = location.hash === "#takeaways" ? "takeaways" : "home";
+      document.querySelectorAll(".slide").forEach((s) => s.classList.toggle("active", s.id === id));
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener("hashchange", show);
+    show();
+    // Arrow keys / space also move between the two slides.
+    document.addEventListener("keydown", (e) => {
+      if (["ArrowRight", "PageDown", " "].includes(e.key) && location.hash !== "#takeaways") { location.hash = "#takeaways"; e.preventDefault(); }
+      if (["ArrowLeft", "PageUp", "Escape"].includes(e.key) && location.hash === "#takeaways") { location.hash = "#home"; e.preventDefault(); }
+    });
+    // Copy the three problem lines from the home page so the deck matches it word for word.
+    fetch("index.html", { cache: "no-store" })
+      .then((r) => r.text())
+      .then((html) => {
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        const src = doc.querySelector("#problem dl");
+        if (!src) return;
+        const target = document.getElementById("deck-lines");
+        target.textContent = "";
+        for (const node of src.children) {
+          const copy = document.createElement(node.tagName.toLowerCase());
+          copy.textContent = node.textContent.trim();
+          if (node.classList.contains("fill")) copy.className = "fill";
+          target.appendChild(copy);
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

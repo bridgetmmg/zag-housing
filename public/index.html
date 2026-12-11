@@ -27,9 +27,25 @@
 
   <main class="wrap">
 
-    <section class="hero">
-      <div class="eyebrow">Off-campus housing for Zags</div>
-      <h1>Find your place near campus.</h1>
+    <!-- 1. THE PROBLEM: Bridget's three lines, in her own words (required to be written without AI). -->
+    <section class="card problem" id="problem">
+      <h1>The Problem</h1>
+      <dl>
+        <dt>The problem:</dt>
+        <dd class="fill">[Bridget: in your own words, what's slow, broken or missing, and for whom?]</dd>
+
+        <dt>How I found it:</dt>
+        <dd class="fill">[Bridget: what you noticed, and how you know it's real.]</dd>
+
+        <dt>What "fixed" looks like:</dt>
+        <dd class="fill">[Bridget: how you'd know your solution worked, something you can check.]</dd>
+      </dl>
+    </section>
+
+    <!-- 2. THE SOLUTION -->
+    <section class="hero" id="solution">
+      <div class="eyebrow">The solution</div>
+      <h2 class="hero-title">Find your place near campus.</h2>
       <p>Every off-campus rental near Gonzaga in one place: live listings checked every morning, a map of the houses that never get advertised, and a sublet board just for Zags.</p>
       <div class="ctas">
         <a class="btn" href="listings.html">See live listings</a>
@@ -38,32 +54,8 @@
       </div>
     </section>
 
-    <section class="card problem">
-      <h1>The Problem</h1>
-      <dl>
-        <dt>The problem:</dt>
-        <dd>Gonzaga only guarantees on-campus housing for first- and second-year students, so most juniors and seniors have to find a place off campus. The university's off-campus housing page is supposed to help, but it isn't kept up to date and it doesn't list all of the options out there. Students end up searching Facebook groups, group chats, yard signs and national rental sites, and still miss houses that never get posted anywhere.</dd>
-
-        <dt>How I know it's real:</dt>
-        <dd id="audit-text">Listings on the GU site stay up after the place is rented, and many houses in the Logan neighborhood are rented by word of mouth and never appear on it at all. <span id="audit-numbers"></span></dd>
-
-        <dt>What "fixed" looks like:</dt>
-        <dd>One site that shows every rental near campus, including the ones that aren't advertised, where listings update themselves every day and disappear when they're gone, and where students can hand off a room when they study abroad or leave mid-lease. No student or landlord has to keep it up to date by hand.</dd>
-      </dl>
-    </section>
-
     <section class="card">
-      <h2>Right now</h2>
-      <div class="stats" id="stats">
-        <div class="stat"><div class="n" id="s-active">—</div><div class="l">active listings within 1.5 miles</div></div>
-        <div class="stat good"><div class="n" id="s-updated">—</div><div class="l">listings last checked</div></div>
-        <div class="stat bad"><div class="n" id="s-removed">—</div><div class="l">stale listings removed automatically</div></div>
-        <div class="stat"><div class="n" id="s-rentals">—</div><div class="l">likely rentals in Logan, listed or not</div></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>My Tools</h2>
+      <h2>Three tools</h2>
       <div class="tools">
         <a class="tool-link" href="listings.html">
           <strong>1 · Live Listings →</strong>
@@ -115,37 +107,25 @@
       </div>
     </section>
 
-    <section class="card">
+    <!-- 3. DID IT WORK? Bridget's own words. -->
+    <section class="card" id="did-it-work">
       <h2>Did it work?</h2>
-      <!-- BRIDGET: replace the two paragraphs below with your own results before you submit. -->
-      <h3>How I tested it:</h3>
-      <p class="fill">Describe who tried the site (for example, 5 classmates looking for housing for next year) and what they did with it.</p>
-      <h3>What I found:</h3>
-      <p class="fill">Compare it to the GU off-campus page: how many current listings each one had, how many stale listings were removed automatically, and what your testers said.</p>
+      <h3>How it was used, and by whom:</h3>
+      <p class="fill">[Bridget: who tried it (people who actually have this problem), and what they did with it.]</p>
+      <h3>Did it fix the problem? How I know:</h3>
+      <p class="fill">[Bridget: compare with your "fixed" line above. The live tracker numbers can be your evidence.]</p>
+      <h3>What I changed after testing:</h3>
+      <p class="fill">[Bridget: at least one change you made because of what didn't work for your testers.]</p>
     </section>
 
   </main>
-  <footer class="site">Not affiliated with Gonzaga University. Listing data from RentCast; property data from the Spokane County Assessor.</footer>
+  <footer class="site">
+    <div class="footer-name">Bridget Grady</div>
+    <div>BMIS 235 Final Project · <a href="presentation.html">View my presentation →</a></div>
+    <div class="small">Not affiliated with Gonzaga University. Listing data from RentCast; property data from the Spokane County Assessor.</div>
+  </footer>
 
-  <script src="js/config.js"></script>
   <script src="js/common.js"></script>
   <script src="js/tracker.js"></script>
-  <script>
-    (async () => {
-      const stats = await getJson("data/stats.json", {});
-      const rentals = await getJson("data/rentals.json", {});
-      document.getElementById("s-active").textContent = stats.activeListings ?? "—";
-      document.getElementById("s-updated").textContent = stats.listingsUpdated ? agoText(stats.listingsUpdated) : "not yet";
-      document.getElementById("s-removed").textContent = stats.totalRemoved ?? 0;
-      document.getElementById("s-rentals").textContent = rentals.count ? rentals.count.toLocaleString() : "—";
-
-      const a = window.AUDIT || {};
-      if (a.checked) {
-        document.getElementById("audit-numbers").textContent =
-          `When I checked ${a.checked} listings on the GU off-campus page${a.date ? " on " + a.date : ""}, ${a.stale} of them were already rented or no longer available` +
-          (a.surveyed ? `, and only ${a.usedGuSite} of ${a.surveyed} students I asked had found their current housing through it.` : ".");
-      }
-    })();
-  </script>
 </body>
 </html>

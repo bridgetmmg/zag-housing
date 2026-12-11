@@ -64,3 +64,20 @@ function addressKey(addr) {
 }
 
 const OWNER_LABEL = { gonzaga: "Gonzaga-owned", company: "Company landlord", individual: "Individual landlord" };
+
+// When a page is opened from the presentation deck (?deck=1), show a "Back to presentation"
+// button on every page of the site for the rest of that browser tab's session.
+(() => {
+  try {
+    if (new URLSearchParams(location.search).has("deck")) sessionStorage.setItem("zh-deck", "1");
+    if (sessionStorage.getItem("zh-deck") !== "1" || /presentation\.html$/.test(location.pathname)) return;
+    const add = () => {
+      const a = document.createElement("a");
+      a.className = "deck-back";
+      a.href = "presentation.html";
+      a.textContent = "← Back to presentation";
+      document.body.appendChild(a);
+    };
+    if (document.body) add(); else document.addEventListener("DOMContentLoaded", add);
+  } catch {}
+})();

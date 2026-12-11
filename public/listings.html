@@ -64,7 +64,10 @@
           </select>
         </div>
       </div>
-      <label class="check small" style="margin-top:10px"><input type="checkbox" id="f-reported"> Show listings that 3+ students reported as already rented</label>
+      <div class="row" style="margin-top:10px; gap:18px">
+        <label class="check small"><input type="checkbox" id="f-saved"> Show only my saved listings</label>
+        <label class="check small"><input type="checkbox" id="f-reported"> Show listings that 3+ students reported as already rented</label>
+      </div>
     </section>
 
     <div class="results-head">
@@ -73,6 +76,24 @@
     </div>
     <div class="cards" id="results"></div>
   </main>
+
+  <!-- shortlist bar: appears once you save a listing -->
+  <div class="shortlist hidden" id="shortlist" role="region" aria-label="Your saved listings">
+    <div class="wrap shortlist-inner">
+      <span class="shortlist-count"><span class="heart">♥</span> <strong id="saved-count">0</strong> saved</span>
+      <div class="shortlist-names" id="saved-names"></div>
+      <button id="open-compare">Compare</button>
+    </div>
+  </div>
+
+  <dialog id="compare" aria-labelledby="compare-title">
+    <div class="compare-head">
+      <h2 id="compare-title">Compare your shortlist</h2>
+      <button class="ghost small" id="close-compare">Close</button>
+    </div>
+    <p class="small muted" style="margin-top:0">Saved in this browser only. ★ marks the best value in each row.</p>
+    <div class="compare-scroll"><table class="compare-table" id="compare-table"></table></div>
+  </dialog>
   <footer class="site">Listing data from RentCast. Always confirm details with the landlord before signing anything.</footer>
 
   <script src="js/common.js"></script>

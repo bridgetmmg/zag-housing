@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "radiusMiles": 1.5,
  "source": "RentCast",
  "listings": [
@@ -20,7 +20,7 @@
    "contactWebsite": null,
    "miles": 0.29,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "509-E-Mission-Ave,---1,-Spokane,-WA-99202",
@@ -39,7 +39,7 @@
    "contactWebsite": null,
    "miles": 0.33,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "940-N-Ruby-St,-Spokane,-WA-99202",
@@ -58,7 +58,7 @@
    "contactWebsite": null,
    "miles": 0.35,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "803-E-Mission-Ave,-Spokane,-WA-99202",
@@ -77,7 +77,7 @@
    "contactWebsite": null,
    "miles": 0.39,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1036-E-Desmet-Ave,-Spokane,-WA-99202",
@@ -96,7 +96,7 @@
    "contactWebsite": null,
    "miles": 0.39,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "807-E-Mission-Ave,-Spokane,-WA-99202",
@@ -115,7 +115,7 @@
    "contactWebsite": null,
    "miles": 0.4,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "511-E-Augusta-Ave,-Spokane,-WA-99207",
@@ -134,7 +134,7 @@
    "contactWebsite": null,
    "miles": 0.41,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1013-E-Sharp-Ave,-Spokane,-WA-99202",
@@ -153,7 +153,7 @@
    "contactWebsite": null,
    "miles": 0.42,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "711-E-Augusta-Ave,-Spokane,-WA-99207",
@@ -172,7 +172,7 @@
    "contactWebsite": null,
    "miles": 0.43,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "417-E-Nora-Ave-Unit-B,-Spokane,-WA-99207",
@@ -191,7 +191,7 @@
    "contactWebsite": null,
    "miles": 0.49,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "817-E-Nora-Ave,-Spokane,-WA-99207",
@@ -210,7 +210,7 @@
    "contactWebsite": null,
    "miles": 0.52,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "943-E-Augusta-Ave,-Spokane,-WA-99207",
@@ -229,7 +229,7 @@
    "contactWebsite": null,
    "miles": 0.53,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "934-E-Nora-Ave,-Spokane,-WA-99207",
@@ -248,7 +248,7 @@
    "contactWebsite": null,
    "miles": 0.55,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "725-E-Indiana-Ave,-Spokane,-WA-99207",
@@ -267,7 +267,7 @@
    "contactWebsite": null,
    "miles": 0.56,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "629-N-Iron-Ct,-Apt-110,-Spokane,-WA-99202",
@@ -286,7 +286,7 @@
    "contactWebsite": null,
    "miles": 0.58,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "318-E-Baldwin-Ave,-Apt-5,-Spokane,-WA-99207",
@@ -305,7 +305,7 @@
    "contactWebsite": null,
    "miles": 0.61,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "318-E-Baldwin-Ave,-Apt-4,-Spokane,-WA-99207",
@@ -324,7 +324,7 @@
    "contactWebsite": null,
    "miles": 0.61,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2012-N-Cincinnati-St,-Apt-3,-Spokane,-WA-99207",
@@ -336,14 +336,14 @@
    "baths": 1,
    "sqft": 940,
    "price": 1200,
-   "listedDate": "2026-12-10",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 0.65,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2012-N-Cincinnati-St,-Spokane,-WA-99207",
@@ -362,7 +362,7 @@
    "contactWebsite": null,
    "miles": 0.65,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2018-N-Cincinnati-St,-Unit-LOWERLEVELROOM3,-Spokane,-WA-99207",
@@ -381,26 +381,7 @@
    "contactWebsite": null,
    "miles": 0.66,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "2018-N-Cincinnati-St,-Unit-LOWERLEVELROOM2,-Spokane,-WA-99207",
-   "address": "2018 N Cincinnati St, Unit LOWERLEVELROOM2, Spokane, WA 99207",
-   "lat": 47.676307,
-   "lng": -117.397725,
-   "type": "Multi-Family",
-   "beds": 3,
-   "baths": 1,
-   "sqft": 840,
-   "price": 625,
-   "listedDate": "2026-12-05",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.66,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "15-N-Grant-St,-Spokane,-WA-99202",
@@ -419,26 +400,7 @@
    "contactWebsite": null,
    "miles": 0.67,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "930-N-Washington-St,-Spokane,-WA-99201",
-   "address": "930 N Washington St, Spokane, WA 99201",
-   "lat": 47.66655,
-   "lng": -117.416656,
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 952,
-   "price": 1350,
-   "listedDate": "2026-09-10",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.67,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1411-E-Iron-Bridge-Way,-Spokane,-WA-99202",
@@ -449,7 +411,7 @@
    "beds": 0,
    "baths": 1,
    "sqft": 380,
-   "price": 1109,
+   "price": 1281,
    "listedDate": "2024-04-12",
    "contactName": null,
    "contactPhone": null,
@@ -457,7 +419,7 @@
    "contactWebsite": null,
    "miles": 0.68,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "827-E-Ermina-Ave,-Spokane,-WA-99207",
@@ -476,7 +438,7 @@
    "contactWebsite": null,
    "miles": 0.72,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1004-E-Ermina-Ave,-Spokane,-WA-99207",
@@ -488,14 +450,14 @@
    "baths": 1.5,
    "sqft": 1958,
    "price": 1950,
-   "listedDate": "2026-12-04",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 0.74,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1024-E-Ermina-Ave,-Spokane,-WA-99207",
@@ -514,7 +476,7 @@
    "contactWebsite": null,
    "miles": 0.76,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1703-E-Cataldo-Ave,-Spokane,-WA-99202",
@@ -533,7 +495,7 @@
    "contactWebsite": null,
    "miles": 0.78,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1449-N-Madelia-St,-Spokane,-WA-99202",
@@ -552,7 +514,7 @@
    "contactWebsite": null,
    "miles": 0.78,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1608-E-Mission-Ave,-Spokane,-WA-99202",
@@ -571,26 +533,7 @@
    "contactWebsite": null,
    "miles": 0.8,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "821-E-Montgomery-Ave,-Spokane,-WA-99207",
-   "address": "821 E Montgomery Ave, Spokane, WA 99207",
-   "lat": 47.678505,
-   "lng": -117.397204,
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 800,
-   "price": 1095,
-   "listedDate": "2026-12-09",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.81,
-   "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "825-E-Montgomery-Ave,-Spokane,-WA-99207",
@@ -609,7 +552,26 @@
    "contactWebsite": null,
    "miles": 0.81,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "821-E-Montgomery-Ave,-Spokane,-WA-99207",
+   "address": "821 E Montgomery Ave, Spokane, WA 99207",
+   "lat": 47.678505,
+   "lng": -117.397204,
+   "type": "Apartment",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 800,
+   "price": 1195,
+   "listedDate": "2026-12-09",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 0.81,
+   "firstSeen": "2026-12-10",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "206-W-Riverside-Ave,-Spokane,-WA-99201",
@@ -628,7 +590,7 @@
    "contactWebsite": null,
    "miles": 0.82,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "211-W-Shannon-Ave,-Spokane,-WA-99205",
@@ -647,7 +609,7 @@
    "contactWebsite": null,
    "miles": 0.83,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2211-N-Hamilton-St,-Spokane,-WA-99207",
@@ -666,7 +628,7 @@
    "contactWebsite": null,
    "miles": 0.83,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2018-N-Normandie-St,-Spokane,-WA-99205",
@@ -685,7 +647,7 @@
    "contactWebsite": null,
    "miles": 0.84,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "228-W-Riverside-Ave,-Ste-302,-Spokane,-WA-99201",
@@ -704,7 +666,7 @@
    "contactWebsite": null,
    "miles": 0.85,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1814-E-Cataldo-Ave,-Spokane,-WA-99202",
@@ -723,26 +685,7 @@
    "contactWebsite": null,
    "miles": 0.87,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1812-E-Mallon-Ave,---1812,-Spokane,-WA-99202",
-   "address": "1812 E Mallon Ave, # 1812, Spokane, WA 99202",
-   "lat": 47.665205,
-   "lng": -117.383537,
-   "type": "Multi-Family",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 808,
-   "price": 1150,
-   "listedDate": "2026-12-09",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.88,
-   "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1608-E-South-Riverton-Ave,-Spokane,-WA-99207",
@@ -761,7 +704,26 @@
    "contactWebsite": null,
    "miles": 0.88,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1812-E-Mallon-Ave,---1812,-Spokane,-WA-99202",
+   "address": "1812 E Mallon Ave, # 1812, Spokane, WA 99202",
+   "lat": 47.665205,
+   "lng": -117.383537,
+   "type": "Multi-Family",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 808,
+   "price": 1150,
+   "listedDate": "2026-12-09",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 0.88,
+   "firstSeen": "2026-12-10",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "111-N-Bernard-St,-Spokane,-WA-99201",
@@ -780,26 +742,7 @@
    "contactWebsite": null,
    "miles": 0.9,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1723-E-Mission-Ave,-Spokane,-WA-99202",
-   "address": "1723 E Mission Ave, Spokane, WA 99202",
-   "lat": 47.67207,
-   "lng": -117.384056,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "price": 750,
-   "listedDate": "2026-11-21",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.91,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1723-E-Mission-Ave,-Apt-4,-Spokane,-WA-99202",
@@ -818,7 +761,26 @@
    "contactWebsite": null,
    "miles": 0.91,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1723-E-Mission-Ave,-Spokane,-WA-99202",
+   "address": "1723 E Mission Ave, Spokane, WA 99202",
+   "lat": 47.67207,
+   "lng": -117.384056,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "price": 750,
+   "listedDate": "2026-11-21",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 0.91,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2215-N-Atlantic-St,---C,-Spokane,-WA-99205",
@@ -837,7 +799,7 @@
    "contactWebsite": null,
    "miles": 0.92,
    "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1215-E-Montgomery-Ave,-Spokane,-WA-99207",
@@ -856,7 +818,7 @@
    "contactWebsite": null,
    "miles": 0.93,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1831-E-Marshall-Ave,-Spokane,-WA-99207",
@@ -867,7 +829,7 @@
    "beds": 2,
    "baths": 1,
    "sqft": null,
-   "price": 1250,
+   "price": 1200,
    "listedDate": "2025-10-25",
    "contactName": null,
    "contactPhone": null,
@@ -875,7 +837,26 @@
    "contactWebsite": null,
    "miles": 0.94,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "420-1-2-W-Shannon-Ave,-Spokane,-WA-99205",
+   "address": "420 1/2 W Shannon Ave, Spokane, WA 99205",
+   "lat": 47.676033,
+   "lng": -117.418221,
+   "type": "Condo",
+   "beds": 2,
+   "baths": 1,
+   "sqft": null,
+   "price": 1350,
+   "listedDate": "2026-12-12",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 0.96,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "315-W-Riverside-Ave,-Unit-305,-Spokane,-WA-99201",
@@ -894,26 +875,7 @@
    "contactWebsite": null,
    "miles": 0.96,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "420-1-2-W-Shannon-Ave,-Spokane,-WA-99205",
-   "address": "420 1/2 W Shannon Ave, Spokane, WA 99205",
-   "lat": 47.676033,
-   "lng": -117.418221,
-   "type": "Condo",
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "price": 1350,
-   "listedDate": "2026-12-09",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 0.96,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "420-W-Shannon-Ave,-Spokane,-WA-99205",
@@ -925,14 +887,14 @@
    "baths": 1,
    "sqft": null,
    "price": 1850,
-   "listedDate": "2026-12-10",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 0.97,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1924-E-Sharp-Ave,-Spokane,-WA-99202",
@@ -951,7 +913,7 @@
    "contactWebsite": null,
    "miles": 0.97,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1423-N-Wall-St,-Apt-11,-Spokane,-WA-99201",
@@ -970,7 +932,7 @@
    "contactWebsite": null,
    "miles": 0.98,
    "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1316-E-Carlisle-Ave,-Spokane,-WA-99207",
@@ -989,7 +951,7 @@
    "contactWebsite": null,
    "miles": 0.99,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2003-E-Desmet-Ave,-Spokane,-WA-99202",
@@ -1008,7 +970,7 @@
    "contactWebsite": null,
    "miles": 0.99,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1509-N-Wall-St,-Unit-1507A,-Spokane,-WA-99201",
@@ -1027,7 +989,7 @@
    "contactWebsite": null,
    "miles": 0.99,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "703-W-Spofford-Ave,-Spokane,-WA-99205",
@@ -1046,7 +1008,7 @@
    "contactWebsite": null,
    "miles": 0.99,
    "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2411-N-Atlantic-St,-Spokane,-WA-99205",
@@ -1065,7 +1027,7 @@
    "contactWebsite": null,
    "miles": 1.01,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2024-E-Cataldo-Ave,-Spokane,-WA-99202",
@@ -1084,7 +1046,7 @@
    "contactWebsite": null,
    "miles": 1.03,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2518-N-Columbus-St,-Spokane,-WA-99207",
@@ -1103,7 +1065,7 @@
    "contactWebsite": null,
    "miles": 1.04,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "801-W-Spofford-Ave,-Spokane,-WA-99205",
@@ -1115,14 +1077,14 @@
    "baths": 2,
    "sqft": 1900,
    "price": 2195,
-   "listedDate": "2026-11-16",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 1.06,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "120-W-3rd-Ave,-Spokane,-WA-99201",
@@ -1132,8 +1094,8 @@
    "type": "Apartment",
    "beds": 1,
    "baths": 1,
-   "sqft": 286,
-   "price": 850,
+   "sqft": 262,
+   "price": 890,
    "listedDate": "2026-10-06",
    "contactName": null,
    "contactPhone": null,
@@ -1141,7 +1103,7 @@
    "contactWebsite": null,
    "miles": 1.06,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2101-E-Boone-Ave,-Spokane,-WA-99202",
@@ -1160,7 +1122,7 @@
    "contactWebsite": null,
    "miles": 1.07,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1842-E-South-Riverton-Ave,-Spokane,-WA-99207",
@@ -1179,7 +1141,7 @@
    "contactWebsite": null,
    "miles": 1.1,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "515-W-Sprague-Ave,-Spokane,-WA-99201",
@@ -1198,7 +1160,7 @@
    "contactWebsite": null,
    "miles": 1.1,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "515-W-Sprague-Ave,-Unit-Studio,-Spokane,-WA-99201",
@@ -1217,7 +1179,7 @@
    "contactWebsite": null,
    "miles": 1.1,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1705-N-Post-St,-Spokane,-WA-99205",
@@ -1236,7 +1198,7 @@
    "contactWebsite": null,
    "miles": 1.1,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1405-N-Lincoln-St,-Spokane,-WA-99201",
@@ -1255,7 +1217,7 @@
    "contactWebsite": null,
    "miles": 1.11,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2201-E-Cataldo-Ave,-Spokane,-WA-99202",
@@ -1274,7 +1236,7 @@
    "contactWebsite": null,
    "miles": 1.13,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1908-E-South-Riverton-Ave,-Spokane,-WA-99207",
@@ -1282,10 +1244,10 @@
    "lat": 47.67524,
    "lng": -117.381157,
    "type": "Apartment",
-   "beds": 2,
+   "beds": 1,
    "baths": 1,
-   "sqft": 850,
-   "price": 1200,
+   "sqft": 630,
+   "price": 1109,
    "listedDate": "2025-05-08",
    "contactName": null,
    "contactPhone": null,
@@ -1293,7 +1255,7 @@
    "contactWebsite": null,
    "miles": 1.13,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "519-E-North-Foothills-Dr,-Spokane,-WA-99207",
@@ -1312,7 +1274,7 @@
    "contactWebsite": null,
    "miles": 1.13,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "806-N-Monroe-St,-Spokane,-WA-99201",
@@ -1331,7 +1293,7 @@
    "contactWebsite": null,
    "miles": 1.14,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1221-N-Monroe-St,-Spokane,-WA-99201",
@@ -1350,7 +1312,7 @@
    "contactWebsite": null,
    "miles": 1.16,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1010-W-Boone-Ave,-Spokane,-WA-99201",
@@ -1369,7 +1331,7 @@
    "contactWebsite": null,
    "miles": 1.17,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "916-W-Augusta-Ave,-Spokane,-WA-99205",
@@ -1388,7 +1350,7 @@
    "contactWebsite": null,
    "miles": 1.18,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "714-S-Hatch-St,-Spokane,-WA-99202",
@@ -1407,64 +1369,7 @@
    "contactWebsite": null,
    "miles": 1.22,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "804-E-Hartson-Ave,-Spokane,-WA-99202",
-   "address": "804 E Hartson Ave, Spokane, WA 99202",
-   "lat": 47.649731,
-   "lng": -117.398308,
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 720,
-   "price": 1000,
-   "listedDate": "2026-06-19",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.22,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "819-E-Cleveland-Ave,-Unit-1,-Spokane,-WA-99207",
-   "address": "819 E Cleveland Ave, Unit 1, Spokane, WA 99207",
-   "lat": 47.684677,
-   "lng": -117.397156,
-   "type": "Condo",
-   "beds": 1,
-   "baths": 1,
-   "sqft": 650,
-   "price": 1150,
-   "listedDate": "2026-11-10",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.23,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "547-E-Fairview-Ave,---549,-Spokane,-WA-99207",
-   "address": "547 E Fairview Ave, # 549, Spokane, WA 99207",
-   "lat": 47.685196,
-   "lng": -117.401932,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": 420,
-   "price": 899,
-   "listedDate": "2026-11-25",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.24,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "547-E-Fairview-Ave,---553,-Spokane,-WA-99207",
@@ -1483,7 +1388,7 @@
    "contactWebsite": null,
    "miles": 1.24,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1101-W-Sinto-Ave,-Spokane,-WA-99201",
@@ -1502,7 +1407,26 @@
    "contactWebsite": null,
    "miles": 1.24,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "547-E-Fairview-Ave,---549,-Spokane,-WA-99207",
+   "address": "547 E Fairview Ave, # 549, Spokane, WA 99207",
+   "lat": 47.685196,
+   "lng": -117.401932,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 420,
+   "price": 899,
+   "listedDate": "2026-11-25",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.24,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "731-S-Hatch-St,-Spokane,-WA-99202",
@@ -1521,7 +1445,7 @@
    "contactWebsite": null,
    "miles": 1.25,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2002-N-Monroe-St,-Spokane,-WA-99205",
@@ -1540,7 +1464,7 @@
    "contactWebsite": null,
    "miles": 1.26,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "308-W-5th-Ave,-Spokane,-WA-99204",
@@ -1559,7 +1483,7 @@
    "contactWebsite": null,
    "miles": 1.27,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "230-E-7th-Ave,-Apt-9,-Spokane,-WA-99202",
@@ -1571,14 +1495,33 @@
    "baths": 1,
    "sqft": 600,
    "price": 1100,
-   "listedDate": "2026-12-10",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 1.28,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1911-N-Monroe-St,-Apt-C,-Spokane,-WA-99205",
+   "address": "1911 N Monroe St, Apt C, Spokane, WA 99205",
+   "lat": 47.675323,
+   "lng": -117.426865,
+   "type": "Condo",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 594,
+   "price": 895,
+   "listedDate": "2026-12-12",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.28,
+   "firstSeen": "2026-12-12",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "165-S-Post,---305,-Spokane,-WA-99201",
@@ -1597,26 +1540,7 @@
    "contactWebsite": null,
    "miles": 1.28,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "226-E-7th-Ave,---9,-Spokane,-WA-99202",
-   "address": "226 E 7th Ave, # 9, Spokane, WA 99202",
-   "lat": 47.648857,
-   "lng": -117.406609,
-   "type": "Single Family",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "price": 1100,
-   "listedDate": "2026-11-25",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.28,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "311-E-Fairview-Ave,-Spokane,-WA-99207",
@@ -1635,7 +1559,7 @@
    "contactWebsite": null,
    "miles": 1.28,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "725-729-W-Carlisle-Ave,-Spokane,-WA-99205",
@@ -1654,7 +1578,26 @@
    "contactWebsite": null,
    "miles": 1.28,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "226-E-7th-Ave,---9,-Spokane,-WA-99202",
+   "address": "226 E 7th Ave, # 9, Spokane, WA 99202",
+   "lat": 47.648857,
+   "lng": -117.406609,
+   "type": "Single Family",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "price": 1100,
+   "listedDate": "2026-11-25",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.28,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "828-W-Mansfield-Ave,-Spokane,-WA-99205",
@@ -1673,7 +1616,7 @@
    "contactWebsite": null,
    "miles": 1.29,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "425-S-Washington-St,-Spokane,-WA-99204",
@@ -1692,45 +1635,7 @@
    "contactWebsite": null,
    "miles": 1.29,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "803-S-Cowley-St,-Spokane,-WA-99202",
-   "address": "803 S Cowley St, Spokane, WA 99202",
-   "lat": 47.648843,
-   "lng": -117.407766,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": 796,
-   "price": 1210,
-   "listedDate": "2026-01-01",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.29,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1111-E-Newark-Ave,-Apt-4,-Spokane,-WA-99202",
-   "address": "1111 E Newark Ave, Apt 4, Spokane, WA 99202",
-   "lat": 47.64954,
-   "lng": -117.393341,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "price": 950,
-   "listedDate": "2026-12-09",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.29,
-   "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1111-E-Newark-Ave,-Spokane,-WA-99202",
@@ -1749,7 +1654,45 @@
    "contactWebsite": null,
    "miles": 1.29,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "803-S-Cowley-St,-Spokane,-WA-99202",
+   "address": "803 S Cowley St, Spokane, WA 99202",
+   "lat": 47.648843,
+   "lng": -117.407766,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 796,
+   "price": 1210,
+   "listedDate": "2026-01-01",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.29,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1111-E-Newark-Ave,-Apt-4,-Spokane,-WA-99202",
+   "address": "1111 E Newark Ave, Apt 4, Spokane, WA 99202",
+   "lat": 47.64954,
+   "lng": -117.393341,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "price": 950,
+   "listedDate": "2026-12-09",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.29,
+   "firstSeen": "2026-12-10",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "716-S-Arthur-St,-Spokane,-WA-99202",
@@ -1768,7 +1711,7 @@
    "contactWebsite": null,
    "miles": 1.3,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1119-W-Augusta-Ave,-Spokane,-WA-99205",
@@ -1787,26 +1730,7 @@
    "contactWebsite": null,
    "miles": 1.31,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "312-E-Euclid-Ave,-Spokane,-WA-99207",
-   "address": "312 E Euclid Ave, Spokane, WA 99207",
-   "lat": 47.686062,
-   "lng": -117.405411,
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 1,
-   "sqft": 760,
-   "price": 1050,
-   "listedDate": "2026-11-03",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.31,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "634-S-Perry-St,-Spokane,-WA-99202",
@@ -1825,7 +1749,26 @@
    "contactWebsite": null,
    "miles": 1.31,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "312-E-Euclid-Ave,-Spokane,-WA-99207",
+   "address": "312 E Euclid Ave, Spokane, WA 99207",
+   "lat": 47.686062,
+   "lng": -117.405411,
+   "type": "Apartment",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 760,
+   "price": 1050,
+   "listedDate": "2026-11-03",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.31,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1038-W-Indiana,-Spokane,-WA-99205",
@@ -1844,7 +1787,7 @@
    "contactWebsite": null,
    "miles": 1.31,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "758-S-Garfield-St,-Spokane,-WA-99202",
@@ -1863,7 +1806,26 @@
    "contactWebsite": null,
    "miles": 1.32,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "918-W-Mansfield-Ave-Apt-A,-Spokane,-WA-99205",
+   "address": "918 W Mansfield Ave Apt A, Spokane, WA 99205",
+   "lat": 47.677868,
+   "lng": -117.42601,
+   "type": "Condo",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 1188,
+   "price": 1345,
+   "listedDate": "2026-12-12",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.33,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "407-E-8th-Ave,-Spokane,-WA-99202",
@@ -1882,26 +1844,7 @@
    "contactWebsite": null,
    "miles": 1.33,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "918-W-Mansfield-Ave-Apt-A,-Spokane,-WA-99205",
-   "address": "918 W Mansfield Ave Apt A, Spokane, WA 99205",
-   "lat": 47.677868,
-   "lng": -117.42601,
-   "type": "Condo",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 1188,
-   "price": 1345,
-   "listedDate": "2026-12-08",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.33,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2504-E-Sharp-Ave,-Spokane,-WA-99202",
@@ -1913,14 +1856,14 @@
    "baths": 2,
    "sqft": null,
    "price": 2575,
-   "listedDate": "2026-12-10",
+   "listedDate": "2026-12-12",
    "contactName": null,
    "contactPhone": null,
    "contactEmail": null,
    "contactWebsite": null,
    "miles": 1.35,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "206-S-Post-St,-Spokane,-WA-99201",
@@ -1939,7 +1882,7 @@
    "contactWebsite": null,
    "miles": 1.35,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "811-W-2nd-Ave,-Spokane,-WA-99201",
@@ -1958,7 +1901,7 @@
    "contactWebsite": null,
    "miles": 1.35,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1111-E-8th-Ave,-Spokane,-WA-99202",
@@ -1977,7 +1920,26 @@
    "contactWebsite": null,
    "miles": 1.36,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "915-E-Euclid-Ave,-Spokane,-WA-99207",
+   "address": "915 E Euclid Ave, Spokane, WA 99207",
+   "lat": 47.686469,
+   "lng": -117.39601,
+   "type": "Apartment",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1536,
+   "price": 1650,
+   "listedDate": "2026-12-11",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.36,
+   "firstSeen": "2026-12-12",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2514-E-Sinto-Ave,-Unit-18,-Spokane,-WA-99202",
@@ -1996,7 +1958,7 @@
    "contactWebsite": null,
    "miles": 1.38,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1316-W-Dean-Ave,-Spokane,-WA-99201",
@@ -2015,26 +1977,7 @@
    "contactWebsite": null,
    "miles": 1.38,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1316-W-Dean-Ave,-Unit-3,-Spokane,-WA-99201",
-   "address": "1316 W Dean Ave, Unit 3, Spokane, WA 99201",
-   "lat": 47.666508,
-   "lng": -117.431923,
-   "type": "Condo",
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "price": 1295,
-   "listedDate": "2026-12-01",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.38,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "205-E-9th-Ave,-Spokane,-WA-99202",
@@ -2053,83 +1996,7 @@
    "contactWebsite": null,
    "miles": 1.39,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "2316-E-South-Riverton-Ave,-Apt-2,-Spokane,-WA-99207",
-   "address": "2316 E South Riverton Ave, Apt 2, Spokane, WA 99207",
-   "lat": 47.677128,
-   "lng": -117.376328,
-   "type": "Condo",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 975,
-   "price": 1495,
-   "listedDate": "2026-11-17",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.39,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1310-W-College-Ave,-Apt-201,-Spokane,-WA-99201",
-   "address": "1310 W College Ave, Apt 201, Spokane, WA 99201",
-   "lat": 47.663731,
-   "lng": -117.431938,
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 2,
-   "sqft": 805,
-   "price": 2150,
-   "listedDate": "2026-10-23",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.4,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "30-E-Dalton-Ave,-Unit-DALTON30,-Spokane,-WA-99207",
-   "address": "30 E Dalton Ave, Unit DALTON30, Spokane, WA 99207",
-   "lat": 47.686855,
-   "lng": -117.409798,
-   "type": "Multi-Family",
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1580,
-   "price": 2000,
-   "listedDate": "2024-07-22",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.4,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1029-W-1st-Ave,-Spokane,-WA-99201",
-   "address": "1029 W 1st Ave, Spokane, WA 99201",
-   "lat": 47.656417,
-   "lng": -117.427782,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "price": 1100,
-   "listedDate": "2025-01-03",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.4,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "32-E-Dalton-Ave,-Spokane,-WA-99207",
@@ -2148,7 +2015,64 @@
    "contactWebsite": null,
    "miles": 1.4,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "30-E-Dalton-Ave,-Unit-DALTON30,-Spokane,-WA-99207",
+   "address": "30 E Dalton Ave, Unit DALTON30, Spokane, WA 99207",
+   "lat": 47.686855,
+   "lng": -117.409798,
+   "type": "Multi-Family",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1580,
+   "price": 2000,
+   "listedDate": "2024-07-22",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.4,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1029-W-1st-Ave,-Spokane,-WA-99201",
+   "address": "1029 W 1st Ave, Spokane, WA 99201",
+   "lat": 47.656417,
+   "lng": -117.427782,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "price": 1100,
+   "listedDate": "2025-01-03",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.4,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1318-W-Mallon-Ave,-Spokane,-WA-99201",
+   "address": "1318 W Mallon Ave, Spokane, WA 99201",
+   "lat": 47.665487,
+   "lng": -117.432096,
+   "type": "Apartment",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 615,
+   "price": 900,
+   "listedDate": "2026-02-17",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.4,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "E-4th-Ave,-Spokane,-WA-99202",
@@ -2167,7 +2091,7 @@
    "contactWebsite": null,
    "miles": 1.4,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "719-E-9th-St,-Spokane,-WA-99202",
@@ -2186,26 +2110,7 @@
    "contactWebsite": null,
    "miles": 1.4,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "1318-W-Mallon-Ave,-Spokane,-WA-99201",
-   "address": "1318 W Mallon Ave, Spokane, WA 99201",
-   "lat": 47.665487,
-   "lng": -117.432096,
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1,
-   "sqft": 615,
-   "price": 1000,
-   "listedDate": "2026-02-17",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.4,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "507-S-Howard-St,-Spokane,-WA-99204",
@@ -2224,7 +2129,26 @@
    "contactWebsite": null,
    "miles": 1.4,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "1310-W-College-Ave,-Apt-201,-Spokane,-WA-99201",
+   "address": "1310 W College Ave, Apt 201, Spokane, WA 99201",
+   "lat": 47.663731,
+   "lng": -117.431938,
+   "type": "Apartment",
+   "beds": 2,
+   "baths": 2,
+   "sqft": 805,
+   "price": 2150,
+   "listedDate": "2026-10-23",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.4,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2914-N-Hogan-St,-Apt-1,-Spokane,-WA-99207",
@@ -2243,7 +2167,7 @@
    "contactWebsite": null,
    "miles": 1.41,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "702-S-Bernard-St,-Spokane,-WA-99204",
@@ -2262,26 +2186,7 @@
    "contactWebsite": null,
    "miles": 1.42,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "729-S-Bernard-St,---VV13,-Spokane,-WA-99204",
-   "address": "729 S Bernard St, # VV13, Spokane, WA 99204",
-   "lat": 47.64864,
-   "lng": -117.416115,
-   "type": "Single Family",
-   "beds": 0,
-   "baths": 1,
-   "sqft": 420,
-   "price": 950,
-   "listedDate": "2026-11-25",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.44,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "729-S-Bernard-St,-Spokane,-WA-99204",
@@ -2300,7 +2205,26 @@
    "contactWebsite": null,
    "miles": 1.44,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "729-S-Bernard-St,---VV13,-Spokane,-WA-99204",
+   "address": "729 S Bernard St, # VV13, Spokane, WA 99204",
+   "lat": 47.64864,
+   "lng": -117.416115,
+   "type": "Single Family",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 420,
+   "price": 950,
+   "listedDate": "2026-11-25",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.44,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "724-W-Buckeye-Ave,-Spokane,-WA-99205",
@@ -2319,7 +2243,7 @@
    "contactWebsite": null,
    "miles": 1.45,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "707-W-5th-Ave,-Spokane,-WA-99204",
@@ -2338,7 +2262,7 @@
    "contactWebsite": null,
    "miles": 1.47,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "524-W-7th-Ave,-Spokane,-WA-99204",
@@ -2357,7 +2281,7 @@
    "contactWebsite": null,
    "miles": 1.48,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1718-N-Smith-St,-Spokane,-WA-99207",
@@ -2376,7 +2300,7 @@
    "contactWebsite": null,
    "miles": 1.48,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "2408-E-1st-Ave,-Spokane,-WA-99202",
@@ -2395,26 +2319,7 @@
    "contactWebsite": null,
    "miles": 1.49,
    "firstSeen": "2026-12-10",
-   "lastConfirmed": "2026-12-11"
-  },
-  {
-   "id": "615-W-6th-Ave-Apt-D,-Spokane,-WA-99204",
-   "address": "615 W 6th Ave Apt D, Spokane, WA 99204",
-   "lat": 47.650143,
-   "lng": -117.421768,
-   "type": "Single Family",
-   "beds": 1,
-   "baths": 1,
-   "sqft": 800,
-   "price": 950,
-   "listedDate": "2026-11-25",
-   "contactName": null,
-   "contactPhone": null,
-   "contactEmail": null,
-   "contactWebsite": null,
-   "miles": 1.49,
-   "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1407-E-Dalton-Ave,-Spokane,-WA-99207",
@@ -2433,7 +2338,7 @@
    "contactWebsite": null,
    "miles": 1.49,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
   },
   {
    "id": "1651-E-North-Foothills-Dr,-Spokane,-WA-99207",
@@ -2452,7 +2357,26 @@
    "contactWebsite": null,
    "miles": 1.49,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-11"
+   "lastConfirmed": "2026-12-12"
+  },
+  {
+   "id": "615-W-6th-Ave-Apt-D,-Spokane,-WA-99204",
+   "address": "615 W 6th Ave Apt D, Spokane, WA 99204",
+   "lat": 47.650143,
+   "lng": -117.421768,
+   "type": "Single Family",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 800,
+   "price": 950,
+   "listedDate": "2026-11-25",
+   "contactName": null,
+   "contactPhone": null,
+   "contactEmail": null,
+   "contactWebsite": null,
+   "miles": 1.49,
+   "firstSeen": "2026-12-09",
+   "lastConfirmed": "2026-12-12"
   }
  ]
 }

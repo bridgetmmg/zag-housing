@@ -354,3 +354,7 @@ body.has-shortlist .deck-back { bottom: 92px; }
   .stats { grid-template-columns: 1fr 1fr; row-gap: 22px; }
   .stat:nth-child(3) { border-left: 0; padding-left: 0; }
 }
+
+/* data warnings on listing cards */
+.data-note { font-size: .82rem; color: var(--brass-ink); background: #f6ecdc; padding: 8px 10px; line-height: 1.45; }
+.data-note.ok { color: #006b68; background: #e3f1ee; }

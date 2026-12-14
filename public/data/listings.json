@@ -58,7 +58,8 @@
    "contactWebsite": null,
    "miles": 0.35,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-13"
+   "lastConfirmed": "2026-12-13",
+   "priceCheck": "Price looks like it may be per bedroom, not for the whole unit. Confirm with the landlord."
   },
   {
    "id": "803-E-Mission-Ave,-Spokane,-WA-99202",
@@ -77,7 +78,8 @@
    "contactWebsite": null,
    "miles": 0.39,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-13"
+   "lastConfirmed": "2026-12-13",
+   "priceCheck": "Bedroom count and size don't match. Confirm details with the landlord."
   },
   {
    "id": "1036-E-Desmet-Ave,-Spokane,-WA-99202",
@@ -381,7 +383,9 @@
    "contactWebsite": null,
    "miles": 0.66,
    "firstSeen": "2026-12-11",
-   "lastConfirmed": "2026-12-13"
+   "lastConfirmed": "2026-12-13",
+   "room": true,
+   "priceCheck": "Single room for rent. The bedroom count is for the whole house."
   },
   {
    "id": "15-N-Grant-St,-Spokane,-WA-99202",
@@ -1160,7 +1164,8 @@
    "contactWebsite": null,
    "miles": 1.1,
    "firstSeen": "2026-12-09",
-   "lastConfirmed": "2026-12-13"
+   "lastConfirmed": "2026-12-13",
+   "priceCheck": "Price looks like it may be per bedroom, not for the whole unit. Confirm with the landlord."
   },
   {
    "id": "515-W-Sprague-Ave,-Unit-Studio,-Spokane,-WA-99201",

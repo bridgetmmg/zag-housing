@@ -15,7 +15,9 @@ try { saved = JSON.parse(localStorage.getItem("zh-saved") || "{}"); } catch {}
 const persistSaved = () => { try { localStorage.setItem("zh-saved", JSON.stringify(saved)); } catch {} };
 const isSaved = (id) => Object.prototype.hasOwnProperty.call(saved, id);
 
+// Rent per bedroom, left blank when the data looks unreliable (see scripts/lib.mjs checkListing).
 function perBed(l) {
+  if (l.priceCheck) return null;
   return l.price && l.beds ? l.price / l.beds : null;
 }
 
@@ -43,7 +45,7 @@ function card(l) {
   return `
     <article class="listing${isSaved(l.id) ? " is-saved" : ""}">
       <button class="save-btn" data-save="${escapeHtml(l.id)}" aria-pressed="${isSaved(l.id)}" aria-label="${isSaved(l.id) ? "Remove from" : "Save to"} shortlist" title="${isSaved(l.id) ? "Saved" : "Save to shortlist"}">${isSaved(l.id) ? "♥" : "♡"}</button>
-      <div class="price">${money(l.price)}<span class="per"> /mo${pb ? ` · ${money(pb)} per bedroom` : ""}</span></div>
+      <div class="price">${money(l.price)}<span class="per"> /mo${l.room ? " · single room" : pb ? ` · ${money(pb)} per bedroom` : ""}</span></div>
       <div class="addr">${escapeHtml(l.address)}</div>
       <div class="facts">
         ${beds ? `<span class="chip">${beds}</span>` : ""}
@@ -56,7 +58,11 @@ function card(l) {
         ${freshnessChip(l)}
         ${isNew ? `<span class="chip good">New this week</span>` : ""}
         ${n ? `<span class="chip bad">${n} student${n > 1 ? "s" : ""} say it's rented</span>` : ""}
+        ${l.priceCheck ? `<span class="chip warn">Check price</span>` : ""}
+        ${l.corrected ? `<span class="chip good">Corrected</span>` : ""}
       </div>
+      ${l.priceCheck ? `<div class="data-note">${escapeHtml(l.priceCheck)}</div>` : ""}
+      ${l.corrected ? `<div class="data-note ok">${escapeHtml(l.corrected)}</div>` : ""}
       ${l.listedDate ? `<div class="small muted">Listed ${niceDate(l.listedDate)}</div>` : ""}
       <div class="contact">${contact || `<a href="https://www.google.com/search?q=${encodeURIComponent('"' + l.address.split(",")[0] + '" Spokane for rent')}" target="_blank" rel="noopener">Find the landlord's listing →</a>`}</div>
       <div class="actions">
@@ -182,7 +188,7 @@ function renderCompare() {
   // Rows: label, value getter, display formatter, and which direction is "best" (if any).
   const rows = [
     ["Rent / month", (l) => l.price, (v) => money(v), "low"],
-    ["Rent per bedroom", (l) => (l.price && l.beds ? l.price / l.beds : null), (v) => money(v), "low"],
+    ["Rent per bedroom", (l) => perBed(l), (v, l) => (l.priceCheck ? "Unclear: check price" : money(v)), "low"],
     ["Bedrooms", (l) => l.beds, (v) => (v === 0 ? "Studio" : v ?? "—"), null],
     ["Bathrooms", (l) => l.baths, (v) => v ?? "—", null],
     ["Size", (l) => l.sqft, (v) => (v ? `${v.toLocaleString()} sq ft` : "—"), "high"],

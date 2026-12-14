@@ -6,7 +6,7 @@
 //    which makes Cloudflare Pages redeploy the site.
 
 import { readFile, writeFile } from "node:fs/promises";
-import { GU, mergeListings } from "./lib.mjs";
+import { GU, mergeListings, applyCorrections } from "./lib.mjs";
 
 const KEY = process.env.RENTCAST_API_KEY;
 const RADIUS_MILES = 1.5;
@@ -39,7 +39,10 @@ async function main() {
 
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
   const prev = await readJson("public/data/listings.json", { listings: [] });
-  const { listings, added, removed } = mergeListings(prev.listings, fetched, today);
+  const merged = mergeListings(prev.listings, fetched, today);
+  const { added, removed } = merged;
+  const corrections = await readJson("public/data/corrections.json", {});
+  const listings = applyCorrections(merged.listings, corrections);
 
   await writeFile(
     "public/data/listings.json",

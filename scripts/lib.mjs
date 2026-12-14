@@ -88,6 +88,42 @@ export function classifyParcel(attrs) {
   return { address: normalizeAddress(site), use: attrs.prop_use_desc || "", owner: type };
 }
 
+// Sanity checks for listing data. RentCast sometimes reports a per-room price as if it were
+// the rent for the whole unit (common with student rentals), or a bedroom count that doesn't
+// fit the size. These listings get a warning instead of misleading numbers.
+export function checkListing(l) {
+  delete l.priceCheck; delete l.room;
+  if (/ROOM/i.test(l.address)) {
+    l.room = true; // e.g. "Unit LOWERLEVELROOM3": a single room, not the whole unit
+    l.priceCheck = "Single room for rent. The bedroom count is for the whole house.";
+    return l;
+  }
+  if (l.sqft && l.beds >= 3 && l.sqft / l.beds < 120) {
+    l.priceCheck = "Bedroom count and size don't match. Confirm details with the landlord.";
+  } else if (l.price && l.beds >= 2 && l.price / l.beds < 400) {
+    l.priceCheck = "Price looks like it may be per bedroom, not for the whole unit. Confirm with the landlord.";
+  }
+  return l;
+}
+
+// Manual fixes in public/data/corrections.json, keyed by listing id, e.g.
+// { "940-N-Ruby-St,-Spokane,-WA-99202": { "price": 3540, "note": "Confirmed with landlord: $885 per bedroom" } }
+// Fields that can be set: price, beds, baths, sqft, type, note, hide (true removes the listing).
+export function applyCorrections(listings, corrections = {}) {
+  const out = [];
+  for (const l of listings) {
+    const fix = corrections[l.id];
+    if (fix && fix.hide) continue;
+    if (fix) {
+      for (const k of ["price", "beds", "baths", "sqft", "type"]) if (fix[k] != null) l[k] = fix[k];
+      l.corrected = fix.note || "Details corrected by hand.";
+      delete l.priceCheck; delete l.room;
+    }
+    out.push(l);
+  }
+  return out;
+}
+
 // Combine today's RentCast results with yesterday's file.
 // - New listings get firstSeen = today.
 // - Listings still on RentCast get lastConfirmed = today.
@@ -129,6 +165,7 @@ export function mergeListings(prevListings, fetched, today, maxAgeDays = 14) {
     });
   }
   const removed = (prevListings || []).filter((l) => !seen.has(l.id)).length;
+  keep.forEach(checkListing);
   keep.sort((a, b) => a.miles - b.miles);
   return { listings: keep, added, removed };
 }

@@ -319,7 +319,26 @@ body.has-shortlist .deck-back { bottom: 92px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 /* ---------- responsive ---------- */
+/* tool tiles inside the solution band */
+.hero { background-position: right var(--gutter) top 70px, 0 0; background-size: min(360px, 30vw), auto; }
+.hero > .hero-tools { max-width: none; display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 48px; border-top: 1px solid rgba(201, 164, 107, .35); }
+.hero-tools a {
+  display: block; padding: 26px 28px 8px; color: var(--ivory); text-decoration: none;
+  border-left: 1px solid rgba(201, 164, 107, .35); transition: background .25s;
+}
+.hero-tools a:first-child { border-left: 0; padding-left: 0; }
+.hero-tools a:hover { background: rgba(246, 242, 234, .05); }
+.hero-tools .num { display: block; font-size: .66rem; font-weight: 600; letter-spacing: .24em; color: var(--brass-light); margin-bottom: 8px; }
+.hero-tools strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.75rem; line-height: 1.1; }
+.hero-tools strong::after { content: " →"; color: var(--brass-light); transition: margin .2s; }
+.hero-tools a:hover strong::after { margin-left: 4px; }
+.hero-tools span:last-child { display: block; color: #cfc6b6; font-size: .92rem; margin-top: 6px; }
+.hero p { margin-bottom: 0; }
+
 @media (max-width: 900px) {
+  .hero > .hero-tools { grid-template-columns: 1fr; }
+  .hero-tools a, .hero-tools a:first-child { padding: 20px 0; border-left: 0; border-top: 1px solid rgba(201, 164, 107, .25); }
+  .hero-tools a:first-child { border-top: 0; }
   .hero { background: var(--forest); padding-top: 72px; padding-bottom: 72px; }
   .tools, .stats, .tracker-grid { grid-template-columns: 1fr 1fr; }
   .tool-link { padding-left: 0; border-left: 0; border-top: 1px solid var(--stone); }

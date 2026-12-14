@@ -8,7 +8,7 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 const campusIcon = L.divIcon({
   className: "",
-  html: '<div style="width:34px;height:34px;border-radius:50%;background:#9fd3c0;border:3px solid #24372f;box-shadow:0 2px 8px #3a4f4866;display:flex;align-items:center;justify-content:center;font:700 12px Inter,system-ui,sans-serif;color:#24372f">GU</div>',
+  html: '<div style="width:34px;height:34px;border-radius:50%;background:#f6f2ea;border:2px solid #24352d;box-shadow:0 2px 8px #3a4f4866;display:flex;align-items:center;justify-content:center;font:700 12px Inter,system-ui,sans-serif;color:#24352d">GU</div>',
   iconSize: [34, 34],
   iconAnchor: [17, 17],
 });
@@ -20,9 +20,9 @@ const layers = { listed: L.layerGroup(), gu: L.layerGroup(), rentals: L.layerGro
 Object.values(layers).forEach((g) => g.addTo(map));
 
 const style = {
-  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#24372f", fillOpacity: 1 },
-  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#e7a99a", fillOpacity: 0.95 },
-  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#6fb59c", fillOpacity: 0.85 },
+  listed: { radius: 8, color: "#fff", weight: 2, fillColor: "#24352d", fillOpacity: 1 },
+  gu: { radius: 6, color: "#fff", weight: 1.5, fillColor: "#a9844e", fillOpacity: 0.95 },
+  rentals: { radius: 4.5, color: "#fff", weight: 1, fillColor: "#8fa59a", fillOpacity: 0.85 },
 };
 
 function titleCase(s) {
@@ -57,7 +57,7 @@ function titleCase(s) {
     const popup = `
       <strong>${escapeHtml(titleCase(r.address))}</strong><br>
       ${escapeHtml(titleCase(r.use))}${r.parcels > 1 ? ` · ${r.parcels} units` : ""}<br>
-      ${escapeHtml(OWNER_LABEL[r.owner] || "")} · 🚶 ~${walk} min to campus
+      ${escapeHtml(OWNER_LABEL[r.owner] || "")} · ~${walk} min to campus
       ${l ? `<hr style="margin:6px 0"><strong>Listed now: ${money(l.price)}/mo</strong>${l.beds ? ` · ${l.beds} bed` : ""}<br><a href="listings.html">See listing details</a>` : ""}`;
     const m = L.circleMarker([r.lat, r.lng], style[kind]).bindPopup(popup);
     m.addTo(layers[kind]);
@@ -71,7 +71,7 @@ function titleCase(s) {
     const popup = `
       <strong>${escapeHtml(l.address)}</strong><br>
       <strong>${money(l.price)}/mo</strong>${l.beds ? ` · ${l.beds} bed` : ""}${l.baths ? ` · ${l.baths} bath` : ""}<br>
-      🚶 ~${walkMinutes(l.miles)} min to campus<br><a href="listings.html">See listing details</a>`;
+      ~${walkMinutes(l.miles)} min to campus<br><a href="listings.html">See listing details</a>`;
     const m = L.circleMarker([l.lat, l.lng], style.listed).bindPopup(popup);
     m.addTo(layers.listed);
     markerById[l.id] = m;

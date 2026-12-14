@@ -7,7 +7,7 @@
   const root = document.getElementById("tracker");
   if (!root) return;
 
-  const C = { line: "#24372f", added: "#008f8c", removed: "#d66a35", surface: "#ffffff" };
+  const C = { line: "#24352d", added: "#008f8c", removed: "#c4782f", surface: "#ffffff" };
   const SVGNS = "http://www.w3.org/2000/svg";
   let history = [];
 
@@ -38,7 +38,7 @@
     const d = document.createElement("div"); d.className = "t-date"; d.textContent = date; tip.appendChild(d);
     for (const [label, value, color] of rows) {
       const r = document.createElement("div"); r.className = "t-row";
-      const k = document.createElement("i"); k.className = "t-key"; k.style.background = color === C.line ? "#9fd3c0" : color;
+      const k = document.createElement("i"); k.className = "t-key"; k.style.background = color === C.line ? "#c9a46b" : color;
       const b = document.createElement("b"); b.textContent = value;
       const s = document.createElement("span"); s.textContent = label;
       r.append(k, b, s); tip.appendChild(r);

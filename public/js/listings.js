@@ -50,7 +50,7 @@ function card(l) {
         ${l.baths != null ? `<span class="chip">${l.baths} bath</span>` : ""}
         ${l.sqft ? `<span class="chip">${l.sqft.toLocaleString()} sq ft</span>` : ""}
         ${l.type ? `<span class="chip">${escapeHtml(l.type)}</span>` : ""}
-        <span class="chip">🚶 ~${walk} min to campus</span>
+        <span class="chip">~${walk} min walk to campus</span>
       </div>
       <div class="facts">
         ${freshnessChip(l)}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" fill="none" stroke="#c9a46b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Line drawing of a craftsman house in the Logan neighborhood">
+  <!-- sky arc and ground -->
+  <path d="M40 300 A170 170 0 0 1 380 300" stroke-opacity=".35"/>
+  <path d="M20 300 H400"/>
+  <path d="M60 312 H360" stroke-opacity=".45"/>
+  <!-- chimney -->
+  <path d="M272 92 V60 H292 V116"/>
+  <path d="M268 60 H296"/>
+  <!-- main gable roof -->
+  <path d="M96 170 L210 78 L324 170"/>
+  <path d="M110 170 L210 90 L310 170" stroke-opacity=".55"/>
+  <!-- gable window and trim -->
+  <path d="M190 150 V124 A20 20 0 0 1 230 124 V150 Z"/>
+  <path d="M210 104 V150 M190 136 H230" stroke-opacity=".6"/>
+  <path d="M120 170 H300"/>
+  <!-- walls -->
+  <path d="M120 170 V300 M300 170 V300"/>
+  <!-- siding lines -->
+  <path d="M124 186 H296 M124 202 H296" stroke-opacity=".22"/>
+  <!-- porch roof -->
+  <path d="M96 214 H324"/>
+  <path d="M104 214 L120 200 H300 L316 214" stroke-opacity=".7"/>
+  <!-- porch columns (tapered craftsman) -->
+  <path d="M112 214 V300 M128 214 V300"/>
+  <path d="M106 260 H134 V300 M106 260 V300" stroke-opacity=".7"/>
+  <path d="M292 214 V300 M308 214 V300"/>
+  <path d="M286 260 H314 V300 M286 260 V300" stroke-opacity=".7"/>
+  <!-- door -->
+  <path d="M196 300 V236 H224 V300"/>
+  <path d="M202 244 H218 V262 H202 Z" stroke-opacity=".6"/>
+  <circle cx="219" cy="276" r="1.6" fill="#c9a46b" stroke="none"/>
+  <!-- windows -->
+  <path d="M146 236 H180 V278 H146 Z M163 236 V278 M146 252 H180"/>
+  <path d="M240 236 H274 V278 H240 Z M257 236 V278 M240 252 H274"/>
+  <!-- porch rail -->
+  <path d="M134 282 H190 M230 282 H286" stroke-opacity=".6"/>
+  <path d="M146 282 V300 M158 282 V300 M170 282 V300 M182 282 V300 M238 282 V300 M250 282 V300 M262 282 V300 M274 282 V300" stroke-opacity=".35"/>
+  <!-- steps -->
+  <path d="M188 300 H232 M184 306 H236 M180 312 H240" stroke-opacity=".8"/>
+  <!-- trees -->
+  <path d="M62 300 V250"/>
+  <path d="M62 250 C40 250 34 226 48 214 C42 196 62 184 74 196 C90 190 100 210 90 222 C100 240 82 254 62 250 Z" stroke-opacity=".75"/>
+  <path d="M360 300 V262"/>
+  <path d="M360 262 C344 262 340 244 350 236 C348 222 364 216 372 226 C386 226 388 244 378 252 C380 262 370 266 360 262 Z" stroke-opacity=".75"/>
+  <!-- path to door -->
+  <path d="M200 312 L176 344 M220 312 L244 344" stroke-opacity=".4"/>
+</svg>

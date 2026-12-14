@@ -10,7 +10,6 @@
 | `public/listings.html` | **Live Listings.** Every rental listed within 1.5 miles of campus, pulled from the RentCast API every morning. Shows "last confirmed" dates, walking time and rent per bedroom. Stale listings are removed automatically, and students can flag one as already rented (3 reports hide it). |
 | `public/map.html` | **Rental Map.** Every likely rental in the Logan neighborhood, listed or not, found in Spokane County property records (the owner's mailing address isn't the house). Listed houses show in blue, Gonzaga-owned in purple. |
 | `public/sublets.html` | **Sublet Board.** Gonzaga emails only. Post a room or search by the dates you need. Posts delete themselves a week after the sublet ends. |
-| `public/about.html` | How the automation works, data sources, what's next. |
 
 ## What runs automatically
 

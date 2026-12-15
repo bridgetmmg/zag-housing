@@ -314,7 +314,7 @@ footer.site::after { content: "Spokane, Washington · Est. 2026"; display: block
 body.has-shortlist .deck-back { bottom: 92px; }
 
 /* ---------- motion ---------- */
-.card, .hero { animation: rise .6s ease both; }
+/* sections appear immediately (no fade-in delay) */
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 

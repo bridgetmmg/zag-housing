@@ -37,13 +37,32 @@ function notConnected() {
   return json({ error: "The sublet board isn't connected to storage yet. Check that the SUBLETS KV binding in wrangler.jsonc deployed." }, 503);
 }
 
+// All public posts are also kept together under one key, so the board loads with a single read
+// instead of one read per post.
+const INDEX = "sublets:index";
+
+async function readIndex(env) {
+  const idx = await env.SUBLETS.get(INDEX, "json");
+  if (idx) return idx;
+  // First run (or index missing): rebuild it from the individual posts.
+  const list = await env.SUBLETS.list({ prefix: "sublet:", limit: 1000 });
+  const posts = (await Promise.all(list.keys.map((k) => env.SUBLETS.get(k.name, "json"))))
+    .filter(Boolean)
+    .map(({ tokenHash, ...pub }) => pub);
+  await env.SUBLETS.put(INDEX, JSON.stringify(posts));
+  return posts;
+}
+
+async function writeIndex(env, posts) {
+  const today = new Date().toISOString().slice(0, 10);
+  await env.SUBLETS.put(INDEX, JSON.stringify(posts.filter((p) => p.end >= today)));
+}
+
 export async function onRequestGet({ env }) {
   if (!env.SUBLETS) return notConnected();
   const today = new Date().toISOString().slice(0, 10);
-  const list = await env.SUBLETS.list({ prefix: "sublet:", limit: 1000 });
-  const posts = (await Promise.all(list.keys.map((k) => env.SUBLETS.get(k.name, "json"))))
+  const posts = (await readIndex(env))
     .filter((p) => p && p.end >= today)
-    .map(({ tokenHash, ...pub }) => pub)
     .sort((a, b) => a.start.localeCompare(b.start));
   return json({ posts });
 }
@@ -86,6 +105,7 @@ export async function onRequestPost({ request, env }) {
   // Delete automatically a week after the sublet ends.
   const secondsLeft = Math.ceil((new Date(post.end + "T00:00:00Z") - Date.now()) / 1000) + 7 * DAY;
   await env.SUBLETS.put(`sublet:${post.id}`, JSON.stringify(record), { expirationTtl: Math.max(secondsLeft, 3600) });
+  await writeIndex(env, [...(await readIndex(env)).filter((p) => p.id !== post.id), post]);
   return json({ post, token }, 201);
 }
 
@@ -98,5 +118,6 @@ export async function onRequestDelete({ request, env }) {
   if (!record) return json({ error: "Post not found." }, 404);
   if (!token || (await sha256(token)) !== record.tokenHash) return json({ error: "You can only remove your own post." }, 403);
   await env.SUBLETS.delete(`sublet:${id}`);
+  await writeIndex(env, (await readIndex(env)).filter((p) => p.id !== id));
   return json({ ok: true });
 }

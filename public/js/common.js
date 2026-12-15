@@ -44,9 +44,11 @@ function agoText(iso) {
   return `${d} days ago`;
 }
 
-async function getJson(url, fallback = null) {
+// "no-cache" = reuse the browser's copy but check with the server that it's still current
+// (a quick "not modified" reply instead of a full download).
+async function getJson(url, fallback = null, cache = "no-cache") {
   try {
-    const res = await fetch(url, { cache: "no-store" });
+    const res = await fetch(url, { cache });
     if (!res.ok) return fallback;
     return await res.json();
   } catch {

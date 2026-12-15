@@ -270,11 +270,13 @@ for (const id of ["f-beds", "f-per", "f-walk", "f-sort", "f-reported", "f-saved"
 (async () => {
   const data = await getJson("data/listings.json", { listings: [] });
   listings = data.listings || [];
-  flags = (await getJson("api/flags", { counts: {} })).counts || {};
   document.getElementById("updated").textContent = data.updated
     ? `Last update: ${niceDate(data.updated)} (${agoText(data.updated)}).`
     : "";
   document.getElementById("empty-note").classList.toggle("hidden", listings.length > 0);
   render();
   updateShortlist();
+  // Student "already rented" reports load after the listings are on screen.
+  flags = (await getJson("api/flags", { counts: {} }, "no-store")).counts || {};
+  if (Object.keys(flags).length) render();
 })();

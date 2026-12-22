@@ -77,13 +77,19 @@
    "active": 122,
    "added": 0,
    "removed": 1
+  },
+  {
+   "date": "2026-12-22",
+   "active": 123,
+   "added": 1,
+   "removed": 0
   }
  ],
  "totalRemoved": 21,
  "rentalsBuilt": "2026-12-08",
  "rentalCount": 1154,
- "listingsUpdated": "2026-12-21",
- "activeListings": 122,
- "addedLastRun": 0,
- "removedLastRun": 1
+ "listingsUpdated": "2026-12-22",
+ "activeListings": 123,
+ "addedLastRun": 1,
+ "removedLastRun": 0
 }
